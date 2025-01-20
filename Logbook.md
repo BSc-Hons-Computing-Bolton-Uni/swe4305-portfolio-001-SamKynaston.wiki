@@ -1,5 +1,5 @@
-# Week One
-# Week Two
-# Week Three
-# Week Four
-# Week Five
+# Week One: Input / Output
+# Week Two: Iteration / Selection
+# Week Three: Classes and Objects
+# Week Four: Data Structures and Collections
+# Week Five: Consolidation
