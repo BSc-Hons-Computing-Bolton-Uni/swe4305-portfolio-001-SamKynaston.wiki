@@ -16,4 +16,8 @@
     <td><b>LO3</b> <br> Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors.</td>
     <td><b>LO4</b> <br> Present effective use of modelling standards to represent system structure, behaviour and interaction.</td>
   </tr>
+  <tr>
+    <td>Demonstrates no understand of basic OO principles. <br><br> No attempt at referencing or incorrect referencing format.</td>
+    <td>Unable to construct basic programs. Demonstrates significant errors in syntax and logic.</td>
+  </tr>
 </table>
