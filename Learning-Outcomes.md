@@ -18,6 +18,6 @@
     <td>Demonstrates a good understanding of basic OO principles, but with some minor errors an dmisconceptions. <br><br> Good understanding of referencing. Minor errors in format and consistency.</td>
      <td>Demonstrates a strong understanding of basic OO princoples, with clear and accurate explanations. <br><br> Good understanding of referencing.  Minor errors in format and consistency.</td>
       <td>Demonstrates an excellent understanding of basic OO principles, with clear, accurate and insightful explanations. <br><br> Excellent understanding of referencing. Consistent, accurate and effective use of format.</td>
-       <td>Demonstrates an exceptional understanding of basic OO principles, with clear, accurate, insightful and creative explanations. Exceptional understanding of referencing. Consistent, accurate, effective and creative use of format.</td>
+       <td>Demonstrates an exceptional understanding of basic OO principles, with clear, accurate, insightful and creative explanations. <br><br> Exceptional understanding of referencing. Consistent, accurate, effective and creative use of format.</td>
   </tr>
 </table>
