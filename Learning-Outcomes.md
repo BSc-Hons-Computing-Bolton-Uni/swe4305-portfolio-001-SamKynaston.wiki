@@ -10,4 +10,8 @@
     <th>Excellent (70-84)</th>
     <th>Fail (85-100)</th>
   </tr>
+  <tr>
+    <td><b>LO1</b> <br> Summarise the basic principles of OO Program Design</td>
+    <td><b>LO1</b> <br> Summarise the basic principles of OO Program Design</td>
+  </tr>
 </table>
