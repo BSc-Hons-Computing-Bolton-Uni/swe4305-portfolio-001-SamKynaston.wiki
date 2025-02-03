@@ -34,20 +34,20 @@
     <td><b>LO3</b> <br> Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors.</td>
     <td>Unable to identify and correct basic errors in programs. Lacks understanding of testing methodologies.</td>
     <td>Identifies some basic errors in programs but struggles to correct them. Demonstrates limited understanding of testing techniques.</td>
-    <td>Demonstrates a basic understanding of some OO principles, but with significant errors and misconceptions. <br><br> Basic understanding of referencing. Some errors n format and consistency.</td>
     <td>Identifies and corrects basic errors in programs. Demonstrates a basic understanding of testing techniques.</td>
-     <td>Identifies and corrects a range of errors in programs. Demonstrates a good understanding of testing techniques and uses them effectively.</td>
-      <td>Identifies and corrects complex errors in programs. Demonstrates a strong understanding of testing techniques and uses them systematically.</td>
-       <td>Identifies and corrects complex errors in programs efficiently and effectively. Demonstrates excellent understanding of testing techniques and uses them creatively.</td>
+    <td>Identifies and corrects a range of errors in programs. Demonstrates a good understanding of testing techniques and uses them effectively.</td>
+    <td>Identifies and corrects complex errors in programs. Demonstrates a strong understanding of testing techniques and uses them systematically.</td>
+    <td>Identifies and corrects complex errors in programs efficiently and effectively. Demonstrates excellent understanding of testing techniques and uses them creatively.</td>
+    <td>Identifies and corrects complex errors in programs with exceptional efficiency and effectiveness. Demonstrates exceptional understanding of testing techniques and uses them innovatively.</td>
   </tr>
   <tr>
     <td><b>LO4</b> <br> Present effective use of modelling standards to represent system structure, behaviour and interaction.</td>
-    <td>Demonstrates no understand of basic OO principles. <br><br> No attempt at referencing or incorrect referencing format.</td>
-    <td>Demonstrates a very limited understanding of basic OO princples. <br><br> Limited attempt at referencing. Significant errors in format and consistency.</td>
-    <td>Demonstrates a basic understanding of some OO principles, but with significant errors and misconceptions. <br><br> Basic understanding of referencing. Some errors n format and consistency.</td>
-    <td>Demonstrates a good understanding of basic OO principles, but with some minor errors an dmisconceptions. <br><br> Good understanding of referencing. Minor errors in format and consistency.</td>
-     <td>Demonstrates a strong understanding of basic OO princoples, with clear and accurate explanations. <br><br> Good understanding of referencing.  Minor errors in format and consistency.</td>
-      <td>Demonstrates an excellent understanding of basic OO principles, with clear, accurate and insightful explanations. <br><br> Excellent understanding of referencing. Consistent, accurate and effective use of format.</td>
-       <td>Demonstrates an exceptional understanding of basic OO principles, with clear, accurate, insightful and creative explanations. <br><br> Exceptional understanding of referencing. Consistent, accurate, effective and creative use of format.</td>
+    <td>Unable to apply modelling stndards. Models are incomplete, inaccurate and lack clarity.</td>
+    <td>Applies basic modelling standards inconsistently. <br><br> Models are partially complete and lack clarity in some areas.</td>
+    <td>Applies basic modelling standards with some accuracy. <br><br> Models are generally complete but lack detail and clarity.</td>
+    <td>Applies modelling stndards effectively. Models are complete, accurate and clear.</td>
+     <td>Applies modelling standards effectively and creatively. Models are complete, accurate, clear, and well structured.</td>
+      <td>Applies modelling standards expertly. Models are comprehensive, accurate, clear, well structured and insightful.</td>
+       <td>Applies modelling standards exceptionally. Models are innovative, comprehensive, accurate, clear, well structured and highly insightful.</td>
   </tr>
 </table>
