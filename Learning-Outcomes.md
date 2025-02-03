@@ -22,13 +22,13 @@
   </tr>
   <tr>
     <td><b>LO2</b> <br> Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions.</td>
-    <td>Demonstrates no understand of basic OO principles. <br><br> No attempt at referencing or incorrect referencing format.</td>
-    <td>Demonstrates a very limited understanding of basic OO princples. <br><br> Limited attempt at referencing. Significant errors in format and consistency.</td>
-    <td>Demonstrates a basic understanding of some OO principles, but with significant errors and misconceptions. <br><br> Basic understanding of referencing. Some errors n format and consistency.</td>
-    <td>Demonstrates a good understanding of basic OO principles, but with some minor errors an dmisconceptions. <br><br> Good understanding of referencing. Minor errors in format and consistency.</td>
-     <td>Demonstrates a strong understanding of basic OO princoples, with clear and accurate explanations. <br><br> Good understanding of referencing.  Minor errors in format and consistency.</td>
-      <td>Demonstrates an excellent understanding of basic OO principles, with clear, accurate and insightful explanations. <br><br> Excellent understanding of referencing. Consistent, accurate and effective use of format.</td>
-       <td>Demonstrates an exceptional understanding of basic OO principles, with clear, accurate, insightful and creative explanations. <br><br> Exceptional understanding of referencing. Consistent, accurate, effective and creative use of format.</td>
+    <td>Unable to construct basic programs. Demonstrates significant errors in syntax and logic.</td>
+    <td>Constructs basic programs with limited success. Frequent errors n syntax and logic.</td>
+    <td>Constructs basic programs with limited success. Frequent errors in syntax and logic.</td>
+    <td>Constructs basic programs with some errors in syntax and logic. Demonstrates limited understanding of programming constructs.</td>
+     <td>Constructs programs with reasonable accuracy and efficiency. Demonstrates understanding of basic programming concepts.</td>
+      <td>Constructs complex programs with accuracy and efficiency. Demonstrates good understanding of programming constructs and notations.</td>
+       <td>Constructs sophisticated programs with accuracy, efficiency, and clarity. Demonstrates excellent understanding of programming constructs, notations, and conventions.</td>
   </tr>
   <tr>
     <td><b>LO3</b> <br> Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors.</td>
