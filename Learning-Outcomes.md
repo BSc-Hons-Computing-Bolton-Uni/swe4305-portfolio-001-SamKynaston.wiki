@@ -8,7 +8,7 @@
     <th>Good (50-59)</th>
     <th>Very Good (60-69)</th>
     <th>Excellent (70-84)</th>
-    <th>Fail (85-100)</th>
+    <th>Outstanding (85-100)</th>
   </tr>
   <tr>
     <td><b>LO1</b> <br> Summarise the basic principles of OO Program Design</td>
@@ -24,11 +24,11 @@
     <td><b>LO2</b> <br> Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions.</td>
     <td>Unable to construct basic programs. Demonstrates significant errors in syntax and logic.</td>
     <td>Constructs basic programs with limited success. Frequent errors n syntax and logic.</td>
-    <td>Constructs basic programs with limited success. Frequent errors in syntax and logic.</td>
     <td>Constructs basic programs with some errors in syntax and logic. Demonstrates limited understanding of programming constructs.</td>
      <td>Constructs programs with reasonable accuracy and efficiency. Demonstrates understanding of basic programming concepts.</td>
       <td>Constructs complex programs with accuracy and efficiency. Demonstrates good understanding of programming constructs and notations.</td>
        <td>Constructs sophisticated programs with accuracy, efficiency, and clarity. Demonstrates excellent understanding of programming constructs, notations, and conventions.</td>
+       <td>Demonstrates exceptional understanding of programming constructs, notations, and conventions, and applies them creatively.</td>
   </tr>
   <tr>
     <td><b>LO3</b> <br> Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors.</td>
