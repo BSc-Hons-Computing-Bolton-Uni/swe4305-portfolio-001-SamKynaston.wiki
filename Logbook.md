@@ -27,13 +27,21 @@ This task was designed to be a simple feet to miles calculator. To accomplish th
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_L46dtX73Od.png)
 A simple interest calculator. The interest percentage was set to 1%, however, I was not told if it should accumulate over 12 months, so I assumed that it was yearly. 
 # Week Two: Iteration / Selection
+## Task One
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_cLaPqYvZRb.png)
+## Task Two
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_T8UFTMifoW.png)
+## Task Three
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_DFtBLSWbsK.png)
+## Task Four
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_yp7SpN09je.png)
+## Task Five
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_u2ZZZ3JQvi.png)
+## Task Six
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_7sLrZlC8Ha.png)
+## Task Seven
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_M8DQRmIiFU.png)
+## Task Eight
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_SSw2V8eTbk.png)
 # Week Three: Classes and Objects
 # Week Four: Data Structures and Collections
