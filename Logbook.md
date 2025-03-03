@@ -49,6 +49,8 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.02.png)
 ## Tasks 11-12
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.10.png)
+## Resulting Output
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.25.18.png)
 # Week Four: Data Structures and Collections
 ## Tasks 
 ## Tasks 1-7
@@ -59,4 +61,6 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.56.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.56.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.16.20.png)
+## Resulting Output
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.25.59.png)
 # Week Five: Consolidation
