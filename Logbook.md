@@ -45,7 +45,10 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_SSw2V8eTbk.png)
 # Week Three: Classes and Objects
 ## Tasks 1 - 10
+In these tasks, I focused on the implementation of the student and course classes. As instructed in Tasks 2, 3 and 7, I wrote constructor functions in both classes as well as output functions. 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.16.54.png)
+## Task 4
+In this task, I had to instantiate an object of Student within the main class. I was then instructed to pass suitable variables into it: in this case, I used dummy data (including my own name). 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.02.png)
 ## Tasks 11-12
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.10.png)
