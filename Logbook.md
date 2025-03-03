@@ -25,6 +25,7 @@ In this task, I was to calculate the average of two numbers (x + y / 2) and then
 In this task, I was to allow two inputs, and then output them in the order they were inputted and in reverse.
 ## Task Six
 👉 "Design a program that allows a user to type in their age. The program should then work out which year they were born and output this to the screen."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_JE6JTKt8yg.png)
 <br><br>
 ## Task Seven
@@ -52,8 +53,28 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 <br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_T8UFTMifoW.png)
 ## Task Three
+👉 "Output the digits between the range of 0 to 9 using a loop."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_DFtBLSWbsK.png)
 ## Task Four
+👉 "Write a program that uses a loop to efficiently print the "seven times multiplication table". The output on screen should resemble the expected output below."
+
+```
+1 x 7 = 7
+2 x 7 = 14
+3 x 7 = 21
+4 x 7 = 28
+5 x 7 = 35
+6 x 7 = 42
+7 x 7 = 49
+8 x 7 = 56
+9 x 7 = 63
+10 x 7 = 70
+11 x 7 = 77
+12 x 7 = 84
+```
+
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_yp7SpN09je.png)
 ## Task Five
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_u2ZZZ3JQvi.png)
