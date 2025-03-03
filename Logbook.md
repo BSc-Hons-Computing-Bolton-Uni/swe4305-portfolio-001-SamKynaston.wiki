@@ -73,16 +73,23 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 11 x 7 = 77
 12 x 7 = 84
 ```
-
 <br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_yp7SpN09je.png)
 ## Task Five
+👉 "Now extend the previous program to ask the user to choose which number they would like to see. For example, the user would input 5 to then see the five-times-table or could then enter 9 for the nine-times-table."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_u2ZZZ3JQvi.png)
 ## Task Six
+👉 "Extend the previous program to include a 'do while' loop that asks the user if they want to restart the program (to see a different times table). If the user does not wish to continue, then the program should display an appropriate 'goodbye' message."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_7sLrZlC8Ha.png)
 ## Task Seven
+👉 "Write a new program that asks the user to enter an exam mark (0-100). Write conditional statements to print out the grade they would achieve from this mark."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_M8DQRmIiFU.png)
 ## Task Eight
+👉 "Write a program that will print only even numbers from a loop that repeats 10 times."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_SSw2V8eTbk.png)
 # Week Three: Classes and Objects
 ## Tasks 1 - 10
