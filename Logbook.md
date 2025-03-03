@@ -1,7 +1,10 @@
 # Week One: Input / Output
 ## Task One
+👉 Within the Main.java file, add a line of code within the main method that will output the text "Hello
+World!" to the screen. Compile and execute the program to check that it works as required.
+Commit and push your changes to Main.java to your repository.
+<br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_JtnedINJwy.png)
-This was a very simple assignment. I only had to print "Hello World!", which I did using the System.out.printnl function.
 ## Task Two
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_tvW6LOd6ZR.png)
 This task was intended to be a simple addition to Task One. In this one, I had to append a string to the end, rather than "world" and set it to John.
