@@ -50,8 +50,9 @@ In these tasks, I focused on the implementation of the student and course classe
 ## Task 4
 In this task, I had to instantiate an object of Student within the main class. I was then instructed to pass suitable variables into it: in this case, I used dummy data (including my own name). 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.02.png)
-## Tasks 11-12
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.10.png)
+## Task 11
+In this task, I was instructed to instantiate the Course class and then call the enrol method in a Student object. In the case of my program, I was able to pass in the object directly, which added it into the object.
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.38.44.png)
 ## Resulting Output
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.25.18.png)
 # Week Four: Data Structures and Collections
