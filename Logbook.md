@@ -44,8 +44,12 @@ This task was designed to be a simple feet to miles calculator. To accomplish th
 A simple interest calculator. The interest percentage was set to 1%, however, I was not told if it should accumulate over 12 months, so I assumed that it was yearly. 
 # Week Two: Iteration / Selection
 ## Task One
+👉 "Extend exercise 6 from Week 1 to output a message if the user is 18 or older."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_cLaPqYvZRb.png)
 ## Task Two
+👉 "Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail)."
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_T8UFTMifoW.png)
 ## Task Three
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_DFtBLSWbsK.png)
