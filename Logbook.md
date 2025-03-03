@@ -3,7 +3,7 @@
 👉 Within the Main.java file, add a line of code within the main method that will output the text "Hello
 World!" to the screen. Compile and execute the program to check that it works as required.
 Commit and push your changes to Main.java to your repository.
-<br>
+<br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_JtnedINJwy.png)
 ## Task Two
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week1/Images/idea64_tvW6LOd6ZR.png)
