@@ -155,3 +155,5 @@ In this task, I was instructed to instantiate the Course class and then call the
 ![](hhttps://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.00.32.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.00.50.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.01.38.png)
+## Resulting Output
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.05.49.png)
