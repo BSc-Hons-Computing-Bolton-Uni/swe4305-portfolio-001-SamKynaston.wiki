@@ -56,7 +56,6 @@ In this task, I was instructed to instantiate the Course class and then call the
 ## Resulting Output (Task 12)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.25.18.png)
 # Week Four: Data Structures and Collections
-## Tasks 
 ## Tasks 1-7
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.11.png)
 ## Updated Creation of Objects
