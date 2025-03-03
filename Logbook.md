@@ -44,12 +44,18 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 ## Task Eight
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_SSw2V8eTbk.png)
 # Week Three: Classes and Objects
+## Tasks 1 - 10
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.16.54.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.02.png)
+## Tasks 11-12
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.17.10.png)
 # Week Four: Data Structures and Collections
+## Tasks 
+## Tasks 1-7
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.11.png)
+## Updated Creation of Objects
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.32.png)
+## Tasks 8-11
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.56.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.56.png)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.16.20.png)
