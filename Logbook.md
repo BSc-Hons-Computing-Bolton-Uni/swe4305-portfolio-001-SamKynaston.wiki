@@ -53,7 +53,7 @@ In this task, I had to instantiate an object of Student within the main class. I
 ## Task 11
 In this task, I was instructed to instantiate the Course class and then call the enrol method in a Student object. In the case of my program, I was able to pass in the object directly, which added it into the object.
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.38.44.png)
-## Resulting Output
+## Resulting Output (Task 12)
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.25.18.png)
 # Week Four: Data Structures and Collections
 ## Tasks 
