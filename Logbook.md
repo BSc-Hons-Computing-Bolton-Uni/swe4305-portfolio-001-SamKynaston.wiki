@@ -93,15 +93,15 @@ A simple interest calculator. The interest percentage was set to 1%, however, I 
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week2/Images/idea64_SSw2V8eTbk.png)
 # Week Three: Classes and Objects
 ## Tasks 1 - 10
-👉 "Declare a Student class with attributes for ID (of data type int) and name (of type String)."
-👉 "Now define a constructor that will assign values that are passed in for ID and name, to the class fields of name and ID."
-👉 "Define a print method that will output the values for these ID and name attributes."
-👉 "Now instantiate an object of the Student class (within main), and pass suitable values for student name (you could use your first name) and an ID number (could be your eight digit ID, or something similar) to the constructor."
-👉 "Test that these values have been passed and assigned correctly by calling the print method on your student object."
-👉 "Now create a Course class with attributes for the (course) code (of data type String), and name (of data type String)."
-👉 "Furthermore, add a constructor that allows the course code and name to be passed in and assigned to the corresponding attributes, and also create a print method that prints out the values of the course attributes to screen."
-👉 "Add an additional attribute to your Student class - just like you created an attribute (with a data type and a variable identified) - create an object of the class Course."
-👉 "Now write a method with the name 'enrol' to your Student class. This method should allow an object of the class Course to be passed in, and this should subsequently be assigned to the Student class attribute of type Course (you created in the previous step)."
+👉 "Declare a Student class with attributes for ID (of data type int) and name (of type String)."<br>
+👉 "Now define a constructor that will assign values that are passed in for ID and name, to the class fields of name and ID."<br>
+👉 "Define a print method that will output the values for these ID and name attributes."<br>
+👉 "Now instantiate an object of the Student class (within main), and pass suitable values for student name (you could use your first name) and an ID number (could be your eight digit ID, or something similar) to the constructor."<br>
+👉 "Test that these values have been passed and assigned correctly by calling the print method on your student object."<br>
+👉 "Now create a Course class with attributes for the (course) code (of data type String), and name (of data type String)."<br>
+👉 "Furthermore, add a constructor that allows the course code and name to be passed in and assigned to the corresponding attributes, and also create a print method that prints out the values of the course attributes to screen."<br>
+👉 "Add an additional attribute to your Student class - just like you created an attribute (with a data type and a variable identified) - create an object of the class Course."<br>
+👉 "Now write a method with the name 'enrol' to your Student class. This method should allow an object of the class Course to be passed in, and this should subsequently be assigned to the Student class attribute of type Course (you created in the previous step)."<br>
 👉 "Now modify the print method of the Student class so that it prints out the details of the course the student is enrolled on. Hint: can you call a method through the course attribute?"
 <br><br>
 In these tasks, I focused on the implementation of the student and course classes. As instructed in Tasks 2, 3 and 7, I wrote constructor functions in both classes as well as output functions. 
@@ -122,21 +122,21 @@ In this task, I was instructed to instantiate the Course class and then call the
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week3/Images/Screenshot%202025-03-03%20at%2009.25.18.png)
 # Week Four: Data Structures and Collections
 ## Tasks 1-7
-👉 "Building on Week 3, create a Module class with attributes (module) name, (module) code. The module name and code should be passed into the constructor."
-👉 "In your Course class (from the previous week), add an attribute that is an instance of the ArrayList class. Then in your Course constructor, add four module objects (with module names and codes) to the module ArrayList."
-👉 "Now modify the print method of the Course class to output the details of the four modules that are stored in the arraylist."
-👉 "Add an attribute to the Student class, which is an integer array (not ArrayList). This array should be created to store four integer marks (with values between 0-100)."
-👉 "In the constructor of the Student class, assign a mark that will correspond with each module."
-👉 "Now amend the print method to print out the module details from the ArrayList, and also print out the mark from the marks array."
+👉 "Building on Week 3, create a Module class with attributes (module) name, (module) code. The module name and code should be passed into the constructor."<br>
+👉 "In your Course class (from the previous week), add an attribute that is an instance of the ArrayList class. Then in your Course constructor, add four module objects (with module names and codes) to the module ArrayList."<br>
+👉 "Now modify the print method of the Course class to output the details of the four modules that are stored in the arraylist."<br>
+👉 "Add an attribute to the Student class, which is an integer array (not ArrayList). This array should be created to store four integer marks (with values between 0-100)."<br>
+👉 "In the constructor of the Student class, assign a mark that will correspond with each module."<br>
+👉 "Now amend the print method to print out the module details from the ArrayList, and also print out the mark from the marks array."<br>
 👉 "Now write a random number generator that will return a number between 0 and 100. Use this to assign a mark to each of the modules."
 <br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.11.png)
 ## Updated Creation of Objects
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.32.png)
 ## Tasks 8-11
-👉 "Now write a method in the Module class that will convert a mark to a letter grade. Utilise an appropriate selection code to return the grade that corresponds to the integer mark that is passed in. Output this grade inline with the mark in the print method and check that the correct grade is printed."
-👉 "Now rewrite this to use an enumerate type for Grade."
-🚀 "Extension: Write a ModuleMark class to enable marks to be separated from students and modules. Create a list of students, and then generate marks randomly for each student's four modules."
+👉 "Now write a method in the Module class that will convert a mark to a letter grade. Utilise an appropriate selection code to return the grade that corresponds to the integer mark that is passed in. Output this grade inline with the mark in the print method and check that the correct grade is printed."<br>
+👉 "Now rewrite this to use an enumerate type for Grade."<br>
+🚀 "Extension: Write a ModuleMark class to enable marks to be separated from students and modules. Create a list of students, and then generate marks randomly for each student's four modules."<br>
 🚀 "Extension: Furthermore, calculate descriptive statistics such as the minimum mark, the maximum mark, and the mean mark and print them to screen. Output the student name and the mark for each of these categories (min, max, mean)."
 <br><br>
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.13.56.png)
