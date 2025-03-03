@@ -145,3 +145,13 @@ In this task, I was instructed to instantiate the Course class and then call the
 ## Resulting Output
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week4/Images/Screenshot%202025-03-03%20at%2009.25.59.png)
 # Week Five: Consolidation
+👉 "Create classes for Product, StockList and StockDemo."<br><br>
+👉 "The Product class should contain attributes for id, name and quantity. It should also contain a constructor, setter and getter methods for the attributes, in addition to the print method which will display the values for each product object."<br><br>
+👉 "The StockList class should instantiate the ArrayList class (remember to import) to create a collection of products. The StockList class should also define methods to add product objects to the products collection and remove product objects from the collection. It should also contain a find method to search the collection for the product with the matching data."<br><br>
+👉 "Next, define a StockDemo class which will define 'test' methods. These test methods should define the code to create product objects (create three to start with). add them to the products ArrayList in StockList, remove them, print them, and search via an attribute."<br><br>
+👉 "Next, in StockDemo, define a method called 'run' - this should call the other test methods defined in step 4."<br><br>
+👉 "Then finally in main, instantiate the StockDemo class and call the run method to initiate the program."<br><br>
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.00.06.png)
+![](hhttps://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.00.32.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.00.50.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Logbook/src/Week5/Images/Screenshot%202025-03-03%20at%2011.01.38.png)
