@@ -13,7 +13,6 @@ number of times the song has been played.
     <li>3. Print a list of all songs stored;</li>
     <li>4. Print a list of songs over a given number of plays</li>
 </ul>
-<br><br>
 ## Data Structure
 <table>
     <tr>
