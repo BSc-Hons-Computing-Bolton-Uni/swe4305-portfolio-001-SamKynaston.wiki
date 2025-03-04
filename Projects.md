@@ -1,4 +1,5 @@
 # Project A: Playlist
+## Project Brief
 👉 Your task is to develop a basic java console application that will emulate the main features of a music
 streaming service such as Spotify or Apple Music. You should code a basic application that is able to store a
 list of song objects. Each song object should be able to store the artist’s name, the song title, and the current
@@ -12,7 +13,16 @@ number of times the song has been played.
     <li>3. Print a list of all songs stored;</li>
     <li>4. Print a list of songs over a given number of plays</li>
 </ul>
-
+<br><br>
+## Data Structure
+<table>
+    <tr>
+        <th>Song Title</th>
+        <th>Artist Name</th>
+        <th>Listens</th>
+    </tr>
+</table>
+⛔️ Custom Song Data Must Be Used!
 ## Artist Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png)
 ## Song Class
