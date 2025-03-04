@@ -26,6 +26,9 @@ number of times the song has been played.
     Playlist (ArrayClass<Song>)
 
 ⛔️ **Custom Song Data Must Be Used!**
+## Design
+### UML Diagram
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Design/SWE4305%20UML%20ProjectA.drawio.png)
 ## Artist Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png)
 ## Song Class
