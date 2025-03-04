@@ -13,6 +13,7 @@ number of times the song has been played.
         4. Print a list of songs over a given number of plays
 
 ## Data Structure
+### Songs
         Title (String)
         Artist (Artist Class)
         Play Count (Int)
