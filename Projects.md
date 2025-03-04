@@ -13,13 +13,9 @@ number of times the song has been played.
         4. Print a list of songs over a given number of plays
 
 ## Data Structure
-<table>
-    <tr>
-        <th>Song Title</th>
-        <th>Artist Name</th>
-        <th>Listens</th>
-    </tr>
-</table>
+        Title (String)
+        Artist (Artist Class)
+        Play Count (Int)
 ⛔️ Custom Song Data Must Be Used!
 ## Artist Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png)
