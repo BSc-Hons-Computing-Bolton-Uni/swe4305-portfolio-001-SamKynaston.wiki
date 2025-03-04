@@ -7,12 +7,11 @@ number of times the song has been played.
 <br><br>
 👉 Your application should have the following features:
 
-<ul>
     <li>1. Add a new song to a list of songs;</li>
     <li>2. Remove a song from the list of songs;</li>
     <li>3. Print a list of all songs stored;</li>
     <li>4. Print a list of songs over a given number of plays</li>
-</ul>
+
 ## Data Structure
 <table>
     <tr>
