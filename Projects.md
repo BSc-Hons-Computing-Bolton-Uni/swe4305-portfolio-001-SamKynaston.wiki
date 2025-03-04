@@ -28,6 +28,7 @@ number of times the song has been played.
 ⛔️ **Custom Song Data Must Be Used!**
 ## Design
 I've placed my UML and Relation Diagrams in this section, along with the sample data I intend on using.
+<br>
 ### UML Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Design/SWE4305%20UML%20ProjectA.drawio.png)
 ## Artist Class
