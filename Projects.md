@@ -24,7 +24,8 @@ number of times the song has been played.
 ### Playlist Class
     ID (Int)
     Playlist (ArrayClass<Song>)
-⛔️ Custom Song Data Must Be Used!
+<br>
+⛔️ **Custom Song Data Must Be Used!**
 ## Artist Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png)
 ## Song Class
