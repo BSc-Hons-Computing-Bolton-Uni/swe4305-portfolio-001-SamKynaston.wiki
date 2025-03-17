@@ -1,18 +1,18 @@
 # 👋 Introduction
 ## Learning Outcomes
 👉 LO1: Summarise the basic principles of object-orientated program design<br>
-👉 LO2: Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions<br>
-👉 Lo3: Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors<br>
+👉 LO2: Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions<br><br>
+👉 Lo3: Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors<br><br>
 👉 LO4: Present effective use of modelling standards to represent system structure, behaviour and interaction
 
 ## Specific Assessment Criteria
 👉 **(20% Logbook)** Develop Object Oriented programming expertise
 through completion of weekly exercises targeting key concepts of the
 Java language including input & output, iteration and selection, classes
-and objects, data structures and collections **(LO2, LO3)**<br>
+and objects, data structures and collections **(LO2, LO3)**<br><br>
 👉 **(60% Project A & B)** Following a Software Development Lifecycle (SDLC)
 process to design, develop, test, evaluate and document 2 distinct
-console-based applications **(LO2, LO3, LO4)**<br>
+console-based applications **(LO2, LO3, LO4)**<br><br>
 👉 **(20% Academic Research & Review)** Conduct research to summarise the
 basic principles of object-oriented program programming & design **(LO1)**
 
