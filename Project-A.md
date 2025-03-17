@@ -16,18 +16,6 @@ number of times the song has been played.
         3. Print a list of all songs stored;
         4. Print a list of songs over a given number of plays
 
-# Data Structure
-## Artist Class
-    ID (Int)
-    Name (String)
-## Song Class
-    ID (Int)
-    Title (String)
-    Artist (Artist Class)
-    Play Count (Int)
-## Playlist Class
-    ID (Int)
-    Playlist (ArrayClass<Song>)
 # Sample Data
 ⛔️ **Custom Data Must Be Used!**
 
@@ -159,6 +147,20 @@ number of times the song has been played.
 
 # UML Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Design/SWE4305%20UML%20ProjectA.drawio.png)
+
+# Data Structure
+## Artist Class
+    ID (Int)
+    Name (String)
+## Song Class
+    ID (Int)
+    Title (String)
+    Artist (Artist Class)
+    Play Count (Int)
+## Playlist Class
+    ID (Int)
+    Playlist (ArrayClass<Song>)
+
 # Relation Diagram
 # Classes
 ## Artist Class
