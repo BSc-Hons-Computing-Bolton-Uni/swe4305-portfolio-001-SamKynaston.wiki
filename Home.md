@@ -1,8 +1,8 @@
 # 👋 Introduction
 ## Learning Outcomes
-👉 LO1: Summarise the basic principles of object-orientated program design<br>
+👉 LO1: Summarise the basic principles of object-orientated program design<br><br>
 👉 LO2: Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions<br><br>
-👉 Lo3: Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors<br><br>
+👉 LO3: Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors<br><br>
 👉 LO4: Present effective use of modelling standards to represent system structure, behaviour and interaction
 
 ## Specific Assessment Criteria
