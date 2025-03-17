@@ -1,7 +1,7 @@
 # Project A: Playlist
 ## Learning Objectives
-👉 LO2 - Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions
-👉 LO3 - Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors
+👉 LO2 - Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions<br>
+👉 LO3 - Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors<br>
 👉 LO4 - Present effective use of modelling standards to represent system structure, behaviour and interaction
 
 ## Project Brief
