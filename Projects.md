@@ -76,6 +76,7 @@ number of times the song has been played.
     </tr>
   </tbody>
 </table>
+
 ### Songs
 <table>
   <thead>
