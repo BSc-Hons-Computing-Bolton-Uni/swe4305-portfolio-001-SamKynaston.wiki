@@ -17,7 +17,7 @@ console-based applications **(LO2, LO3, LO4)**<br><br>
 basic principles of object-oriented program programming & design **(LO1)**
 
 ## Page List (in order)
-* [Learning Objectives](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Learning-Outcomes)
+* [Marking Criteria](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Learning-Outcomes)
 * [Logbook](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook)
 
   * [Task One](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-one)
