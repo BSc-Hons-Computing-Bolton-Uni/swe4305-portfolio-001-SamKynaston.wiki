@@ -1,4 +1,9 @@
 # Project A: Playlist
+## Learning Objectives
+👉 LO2 - Construct logically and syntactically correct programs by utilising appropriate programming constructs, notations and conventions
+👉 LO3 - Demonstrate systemic testing of programmed solutions to identify and correct syntax, semantic and logical errors
+👉 LO4 - Present effective use of modelling standards to represent system structure, behaviour and interaction
+
 ## Project Brief
 👉 Your task is to develop a basic java console application that will emulate the main features of a music
 streaming service such as Spotify or Apple Music. You should code a basic application that is able to store a
