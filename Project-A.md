@@ -148,6 +148,8 @@ number of times the song has been played.
 # UML Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Design/SWE4305%20UML%20ProjectA.drawio.png)
 
+# Relation Diagram
+
 # Data Structure
 ## Artist Class
     ID (Int)
@@ -161,7 +163,6 @@ number of times the song has been played.
     ID (Int)
     Playlist (ArrayClass<Song>)
 
-# Relation Diagram
 # Classes
 ## Artist Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png)
