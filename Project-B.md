@@ -6,10 +6,10 @@
 <details>
     <summary>🚀 Click to View the UML Code for this</summary>
 
----
-title: Project B - Student Performance
----
-classDiagram
+    ---
+    title: Project B - Student Performance
+    ---
+    classDiagram
     class Main {
         -ArrayList Students
         -ArrayList Modules
