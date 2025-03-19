@@ -4,7 +4,6 @@
 <details>
     <summary>Click to View the UML Code for this</summary>
     ```
-    classDiagram
         class Main {
             -ArrayList Students
             -ArrayList Modules
