@@ -10,7 +10,14 @@ This is a console-based application that should allow the user to:
 - Calculate and display student grades based on predefined grading criteria;
 - Calculate the mean mark, minimum mark and maximum mark for each module
 - Display a grade profile (the percentage of students obtaining each grade) per module
-
+## Mark Scheme
+| Mark Range | Grade | Classification        |
+|------------|-------|-----------------------|
+| 70-100     | A     | First Class           |
+| 60-69      | B     | Upper Second Class    |
+| 50-59      | C     | Lower Second Class    |
+| 40-49      | D     | Third Class           |
+| 0-39       | F     | Fail                  |
 # Design Work
 ## Class Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectB/Screenshots/Design/Class%20Diagram.png)
