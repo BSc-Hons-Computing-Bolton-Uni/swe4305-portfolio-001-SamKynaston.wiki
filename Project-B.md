@@ -1,6 +1,8 @@
 # Design Work
 ## Class Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectB/Screenshots/Design/Screenshot%202025-03-19%20at%2011.44.37.png)
+<details>
+    <summary>Click to View the UML Code for this</summary>
 ```
 ---
 title: Project B - Student Performance
@@ -57,3 +59,4 @@ classDiagram
     Main --> Student : Contains
     Main --> Module : Contains
 ```
+</details>
