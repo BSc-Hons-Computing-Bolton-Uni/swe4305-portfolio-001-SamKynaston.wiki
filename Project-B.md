@@ -12,7 +12,6 @@
             +RemoveStudent(int ID)
             +RemoveModule(String code)
         }
-
         class Student {
             -int ID
             -String Name
@@ -25,7 +24,6 @@
             +GetName()
             +GetModules()
         }
-
         class Module {
             -String Code
             -ArrayList Marks
@@ -33,7 +31,6 @@
             +AddMark(Student Student, double Mark) Mark
             +RemoveMark(Student Student, double Mark) null
         }
-
         class Mark {
             -int StudentID
             -double Mark
@@ -41,7 +38,6 @@
             +GetStudent() Student
             +GetMark() Mark
         }
-
         class StatisticCalculator {
             +CalculateGrade(double Mark) String
             +CalculateMean(double Mark) double
