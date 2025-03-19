@@ -1,7 +1,7 @@
 # Project Brief
 ## Summary
-👉 The aim of this project is to design and implement a console-based Java-based object-oriented application to manage student marks and grades for university modules on the Bolton University BSc(Hons) Computing course (3 year programme).<br>
-👉 The system should be user-friendly, efficient, and reliable.<br>
+👉 The aim of this project is to design and implement a console-based Java-based object-oriented application to manage student marks and grades for university modules on the Bolton University BSc(Hons) Computing course (3 year programme).<br><br>
+👉 The system should be user-friendly, efficient, and reliable.<br><br>
 👉 The Object Oriented design should be robust for representing students, modules, marks and grades. It should utilise appropriate object oriented principles (encapsulation, inheritance, polymorphism), and implement data structures (e.g. arrays, lists, maps) to store student information, module details and marks. Consider data validation and error handling to ensure data integrity.
 ## User Interactivity
 This is a console-based application that should allow the user to:
