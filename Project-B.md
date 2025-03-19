@@ -7,29 +7,29 @@
     <summary>🚀 Click to View the UML Code for this</summary>
 
     ---
-    title: Project B - Student Performance
-    ---
-    classDiagram
+title: Project B - Student Performance
+---
+classDiagram
     class Main {
         -ArrayList Students
         -ArrayList Modules
         +CreateStudent(String name) Student
         +CreateModule(String code) Module
-        +RemoveStudent(int ID)
-        +RemoveModule(String code)
+        +RemoveStudent(int ID) null
+        +RemoveModule(String code) null
     }
 
     class Student {
         -int ID
         -String Name
         -ArrayList Modules
-        +SetID()
-        +SetName()
-        +AddModule(Module module)
-        +RemoveModule()
-        +GetID()
-        +GetName()
-        +GetModules()
+        +SetID() null
+        +SetName() null
+        +AddModule(Module module) Module
+        +RemoveModule() null
+        +GetID() null
+        +GetName() null
+        +GetModules() null
     }
 
     class Module {
@@ -37,7 +37,7 @@
         -ArrayList Marks
         +SetCode(String code) null
         +AddMark(Student student, double mark) Mark
-        +UpdateMark(Student student, double Mark)
+        +UpdateMark(Student student, double Mark) Mark
         +RemoveMark(Student student) null
     }
 
