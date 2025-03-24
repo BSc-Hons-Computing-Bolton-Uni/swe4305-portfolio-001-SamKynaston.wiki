@@ -33,23 +33,31 @@ This is a console-based application that should allow the user to:
     class Main {
         -ArrayList Students
         -ArrayList Modules
+        -ArrayList Courses
         +CreateStudent(String name) Student
         +CreateModule(String code) Module
+        +CreateCourse(String code) Course
         +RemoveStudent(int ID) null
         +RemoveModule(String code) null
+        +RemoveCourse(String code)
     }
 
     class Student {
         -int ID
         -String Name
-        -ArrayList Modules
         +SetID() null
         +SetName() null
-        +AddModule(Module module) Module
-        +RemoveModule() null
         +GetID() null
         +GetName() null
         +GetModules() null
+    }
+
+    class Course {
+        -String Code
+        -String Name
+        -ArrayList Modules
+        +AddModule(Module module) Module
+        +RemoveModule() null
     }
 
     class Module {
@@ -76,9 +84,11 @@ This is a console-based application that should allow the user to:
         +CalculateMaximum(double mark) double
     }
 
-    Student "*" --o "*" Module : Is Apart Of
+    Student "*" --o "*" Course : Is Apart Of
+    Course "*" --o "*" Module : Teaches
     Module "*" --* "*" Mark : Contains
     Mark "*" *-- "*" Statistic : Calculates
     Main --> Student : Contains
     Main --> Module : Contains
+    Main --> Course : Contains
 </details>
