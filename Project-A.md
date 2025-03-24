@@ -151,6 +151,53 @@ number of times the song has been played.
 ## Class Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Design/SWE4305%20UML%20ProjectA.drawio.png)
 
+<details>
+    <summary>🚀 Click to View the UML Code for this</summary>
+
+    ---
+    title: Project A
+    ---
+    classDiagram
+    class Artist {
+        -int ID
+        -String Name
+        +SetID(int ID)
+        +SetName(String name)
+        +GetID() int
+        +GetName() String
+    }
+
+    class Playlist {
+        -int ID
+        -ArrayList Playlist
+        +SetID(int ID)
+        +AddSong(Song Song)
+        +RemoveSong(Song Song)
+        +GetSize() int
+        +IsSongInPlaylist(Song Song) boolean
+        +GetSongs() ArrayList
+        +PrintPlaylist()
+    }
+
+    class Song {
+        -int ID
+        -String Name
+        -Artist Artist
+        -int Plays
+        +SetID(int ID)
+        +SetName(String Name)
+        +SetArtist(Artist Artist)
+        +SetPlays(int Plays)
+        +GetID() int
+        +GetName() String
+        +GetArtist() Artist
+        +GetPlays() Plays
+    }
+
+    Playlist --o Song
+    Song --o Artist
+</details>
+
 # Data Structure
 ## Artist Class
     ID (Int)
