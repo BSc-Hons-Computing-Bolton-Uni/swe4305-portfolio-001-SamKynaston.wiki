@@ -77,7 +77,7 @@ This is a console-based application that should allow the user to:
 
     Student "*" --o "*" Module : Is Apart Of
     Module "*" --* "*" Mark : Contains
-    StatisticCalculator "*" --> "*" Mark : Calculates
+    Mark "*" *-- "*" StatisticCalculator : Calculates
     Main --> Student : Contains
     Main --> Module : Contains
 </details>
