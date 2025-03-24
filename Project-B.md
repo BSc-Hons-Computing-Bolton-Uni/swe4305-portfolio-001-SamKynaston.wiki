@@ -49,11 +49,13 @@ This is a console-based application that should allow the user to:
     class Student {
         -int ID
         -String Name
+        -ArrayList Courses
         +SetID() null
         +SetName() null
-        +GetID() null
-        +GetName() null
-        +GetModules() null
+        +AddCourse() null
+        +GetID() int
+        +GetName() String
+        +GetCourses() ArrayList
     }
 
     class Course {
