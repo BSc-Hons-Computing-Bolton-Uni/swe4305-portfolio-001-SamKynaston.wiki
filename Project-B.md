@@ -68,7 +68,7 @@ This is a console-based application that should allow the user to:
         +GetMark() Mark
     }
 
-    class StatisticCalculator {
+    class Statistic {
         +CalculateGrade(double mark) String
         +CalculateMean(double mark) double
         +CalculateAverage(double mark) double
@@ -77,7 +77,7 @@ This is a console-based application that should allow the user to:
 
     Student "*" --o "*" Module : Is Apart Of
     Module "*" --* "*" Mark : Contains
-    Mark "*" *-- "*" StatisticCalculator : Calculates
+    Mark "*" *-- "*" Statistic : Calculates
     Main --> Student : Contains
     Main --> Module : Contains
 </details>
