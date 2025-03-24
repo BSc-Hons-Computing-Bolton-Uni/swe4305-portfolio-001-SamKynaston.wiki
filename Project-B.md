@@ -21,6 +21,7 @@ This is a console-based application that should allow the user to:
 | 0-39       | F     | Fail                  |
 ## Courses
 ## Modules
+## Students
 # Design Work
 ## Class Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectB/Screenshots/Design/Class%20Diagram.png)
