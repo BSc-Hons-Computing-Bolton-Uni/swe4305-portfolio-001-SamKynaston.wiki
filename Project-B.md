@@ -68,6 +68,8 @@ This is a console-based application that should allow the user to:
         -String Code
         -ArrayList Marks
         +SetCode(String code) null
+        +DisplayGradeProfile() Output
+        +DisplayGradeStatistics() Output
         +AddMark(Student student, double mark) Mark
         +UpdateMark(Student student, double Mark) Mark
         +RemoveMark(Student student) null
@@ -79,9 +81,11 @@ This is a console-based application that should allow the user to:
         +SetMark(double mark)
         +GetStudent() Student
         +GetMark() Mark
+        +PrintStatistics() Output
     }
 
     class Statistic {
+        <<Enumeration>>
         +CalculateGrade(double mark) String
         +CalculateMean(double mark) double
         +CalculateAverage(double mark) double
