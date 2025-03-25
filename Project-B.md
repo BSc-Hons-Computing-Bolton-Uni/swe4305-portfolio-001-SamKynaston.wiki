@@ -103,7 +103,7 @@ This is a console-based application that should allow the user to:
     Student "*" --o "*" Course : Is Apart Of
     Course "*" --o "*" Module : Teaches
     Module "*" --* "*" Mark : Contains
-    Mark "*" *-- "*" Statistic : Calculates
+    Mark "*" <-- "*" Statistic : Calculates
     Mark --* GradeLetter : Contains
     Main --> Student : Contains
     Main --> Module : Contains
