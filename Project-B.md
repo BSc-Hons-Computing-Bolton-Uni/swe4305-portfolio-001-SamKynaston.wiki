@@ -30,9 +30,6 @@ This is a console-based application that should allow the user to:
 <details>
     <summary>🚀 Click to View the UML Code for this</summary>
 
-    ---
-    title: Project B - Student Performance
-    ---
     classDiagram
     class Main {
         -ArrayList Students
@@ -90,10 +87,10 @@ This is a console-based application that should allow the user to:
 
     class GradeLetter {
         <<Enumeration>>
-        +Double MinMarks
-        +Double MaxMarks
-        +String Grade
-        -GetGradeForMarks(double marks)
+        -Double MinMarks
+        -Double MaxMarks
+        -String Grade
+        +GetGradeForMarks(double marks)
     }
 
     class Statistic {
