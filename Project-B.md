@@ -80,15 +80,24 @@ This is a console-based application that should allow the user to:
     class Mark {
         -int StudentID
         -double Mark
+        -String Grade
         +SetMark(double mark)
         +GetStudent() Student
         +GetMark() Mark
+        +GetGrade() String
         +PrintStatistics() Output
     }
 
-    class Statistic {
+    class GradeLetter {
         <<Enumeration>>
-        +CalculateGrade(double mark) String
+        +Double MinMarks
+        +Double MaxMarks
+        +String Grade
+        -GetGradeForMarks(double marks)
+    }
+
+    class Statistic {
+        -GetTotalMarks(String operation ArrayList Marks)
         +CalculateMean(double mark) double
         +CalculateAverage(double mark) double
         +CalculateMaximum(double mark) double
@@ -98,6 +107,7 @@ This is a console-based application that should allow the user to:
     Course "*" --o "*" Module : Teaches
     Module "*" --* "*" Mark : Contains
     Mark "*" *-- "*" Statistic : Calculates
+    Mark --* GradeLetter : Contains
     Main --> Student : Contains
     Main --> Module : Contains
     Main --> Course : Contains
