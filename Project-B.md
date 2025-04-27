@@ -30,82 +30,178 @@ This is a console-based application that should allow the user to:
 <details>
     <summary>🚀 Click to View the UML Code for this</summary>
 
-    classDiagram
+---
+title: Project B - Student Performance (Complete Class Diagram)
+---
+
+classDiagram
     class Main {
-        -ArrayList Students
-        -ArrayList Modules
-        -ArrayList Courses
-        +CreateStudent(String name) Student
-        +CreateModule(String code) Module
-        +CreateCourse(String code) Course
-        +RemoveStudent(int ID) null
-        +RemoveModule(String code) null
-        +RemoveCourse(String code)
+        +ArrayList~Student~ Students
+        +ArrayList~Module~ Modules
+        +ArrayList~Course~ Courses
+        +ClearScreen() void
     }
 
     class Student {
         -int ID
-        -String Name
-        -ArrayList Courses
-        +SetID() null
-        +SetName() null
-        +AddCourse() null
+        -boolean IsIDSet
+        -String Forename
+        -String Surname
+        -ArrayList~Course~ Courses
+        -ArrayList~Mark~ Marks
+        +SetID(int ID) boolean
+        +SetForename(String forename) void
+        +SetSurname(String surname) void
         +GetID() int
-        +GetName() String
-        +GetCourses() ArrayList
+        +GetForename() String
+        +GetSurname() String
+        +GetCourses() ArrayList~Course~
+        +GetMarks() ArrayList~Mark~
+        +AddMark(Mark mark) boolean
+        +RemoveMark(Mark mark) boolean
+        +AddCourse(Course course) boolean
+        +RemoveCourse(Course course) boolean
+        +Print() String
     }
 
     class Course {
         -String Code
         -String Name
-        -ArrayList Modules
-        +AddModule(Module module) Module
-        +RemoveModule() null
+        -ArrayList~Module~ Modules
+        -ArrayList~Student~ Students
+        +SetName(String name) void
+        +AddModule(Module module) boolean
+        +RemoveModule(Module module) boolean
+        +AddStudent(Student student) boolean
+        +RemoveStudent(Student student) boolean
+        +GetName() String
+        +GetCode() String
+        +GetStudents() ArrayList~Student~
+        +GetModules() ArrayList~Module~
     }
 
     class Module {
         -String Code
-        -ArrayList Marks
-        +SetCode(String code) null
-        +DisplayGradeProfile() Output
-        +DisplayGradeStatistics() Output
-        +AddMark(Student student, double mark) Mark
-        +UpdateMark(Student student, double Mark) Mark
-        +RemoveMark(Student student) null
+        -boolean IsMandatory
+        -ArrayList~Mark~ Marks
+        +AddMark(Mark mark) boolean
+        +RemoveMark(Student student) boolean
+        +SetCode(String code) void
+        +DisplayGradeProfile() void
+        +DisplayGradeStatistics() void
+        +UpdateGradeStatistics() void
+        +GetAverageMark() double
+        +GetHighestMark() double
+        +GetLowestMark() double
+        +GetAverageGrade() String
     }
 
     class Mark {
-        -int StudentID
+        -Student Student
+        -Module Module
         -double Mark
         -String Grade
-        +SetMark(double mark)
-        +GetStudent() Student
-        +GetMark() Mark
+        +SetMark(double mark) boolean
+        +SetModule(Module module) boolean
+        +SetStudent(Student student) boolean
         +GetGrade() String
-        +PrintStatistics() Output
+        +GetStudent() Student
+        +GetModule() Module
+        +GetMark() double
+        +PrintStatistics() void
+        +Print() String
     }
 
     class GradeLetter {
-        <<Enumeration>>
-        -Double MinMarks
-        -Double MaxMarks
-        -String Grade
-        +GetGradeForMarks(double marks)
+        +FIRST_CLASS
+        +UPPER_SECOND_CLASS
+        +LOWER_SECOND_CLASS
+        +THIRD_CLASS
+        +FAIL
+        +GetGradeForMarks(double marks) String
     }
 
-    class Statistic {
-        -GetTotalMarks(String operation ArrayList Marks)
-        +CalculateMean(double mark) double
-        +CalculateAverage(double mark) double
-        +CalculateMaximum(double mark) double
+    class OptionMenu {
+        -String Name
+        -ArrayList~T~ Options
+        +AddAction(T action) void
+        +SetName(String name) void
+        +Execute() T
+        +GetName() String
     }
 
-    Student "*" --o "*" Course : Is Apart Of
-    Course "*" --o "*" Module : Teaches
-    Module "*" --* "*" Mark : Contains
-    Mark "*" <-- "*" Statistic : Calculates
-    Mark --* GradeLetter : Contains
-    Main --> Student : Contains
-    Main --> Module : Contains
-    Main --> Course : Contains
+    class SelectionMenu {
+        -String Name
+        -ArrayList~T~ Options
+        +AddOption(T option) void
+        +SetName(String name) void
+        +Execute() T
+        +GetName() String
+    }
+
+    class MainMenu {
+        +MainMenu() Constructor
+    }
+
+    class StudentSelection {
+        +StudentSelection(ArrayList~Student~ options) Constructor
+    }
+
+    class CourseSelection {
+        +CourseSelection(ArrayList~Course~ options) Constructor
+    }
+
+    class ModuleSelection {
+        +ModuleSelection(ArrayList~Module~ options) Constructor
+    }
+
+    class Menu~T~ {
+        <<interface>>
+        +SetName(String name) void
+        +GetName() String
+        +DisplayOptions(ArrayList~T~ options) void
+        +UserInput(ArrayList~T~ options) T
+        +Execute() T
+    }
+
+    class ExtendedT {
+        <<interface>>
+        +Print() String
+    }
+
+    class Action {
+        +Action(String name, Runnable execute) Constructor
+        +Execute() void
+        +Print() String
+    }
+
+    class Input {
+        +ReadIntInRange(String prompt, int min, int max) int
+        +ReadInt(String prompt)
+    }
+
+    %% Relationships
+    Main --> Student : contains
+    Main --> Course : contains
+    Main --> Module : contains
+    Student "1" --> "*" Course : enrolls
+    Student "1" --> "*" Mark : has
+    Course "1" --> "*" Module : includes
+    Course "1" --> "*" Student : has
+    Module "1" --> "*" Mark : records
+    Mark --> Student : belongs to
+    Mark --> Module : relates to
+    Mark --> GradeLetter : determines
+    OptionMenu --> Action : uses
+    OptionMenu --|> Menu~T~ : implements
+    SelectionMenu --|> Menu~T~ : implements
+    OptionMenu o--> ExtendedT : has options
+    SelectionMenu o--> ExtendedT : has options
+    Student --|> ExtendedT : implements
+    Mark --|> ExtendedT : implements
+    Action --|> ExtendedT : implements
+    MainMenu --|> OptionMenu~Action~
+    StudentSelection --|> SelectionMenu~Student~
+    CourseSelection --|> SelectionMenu~Course~
+    ModuleSelection --|> SelectionMenu~Module~
 </details>
