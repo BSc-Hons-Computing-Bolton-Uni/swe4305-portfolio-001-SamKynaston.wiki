@@ -205,5 +205,6 @@ classDiagram
     CourseSelection --|> SelectionMenu~Course~
     ModuleSelection --|> SelectionMenu~Module~
 </details>
+
 # Testing
 ## Blackbox Tests
