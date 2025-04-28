@@ -223,13 +223,12 @@ number of times the song has been played.
 ## Formatter & Colours Class
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.30.20.png)
 ## Main Class
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.42.09.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.42.25.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.42.42.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.42.58.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.43.08.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.43.19.png)
-![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-18%20at%2013.43.28.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/1.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/2.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/3.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/4.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/5.png)
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Main/6.png)
 
 # Unit Testing
 ## Code
