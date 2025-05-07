@@ -206,6 +206,74 @@ classDiagram
     ModuleSelection --|> SelectionMenu~Module~
 </details>
 
+## Use-Case Diagram
+<details>
+    <summary>🚀 Click to view the UML for this!</summary>
+@startuml
+
+:User: as User
+
+package UniversityManager {
+    :Student Manager: as StudentManager
+    :Course Manager: as CourseManager
+    :Marks Manager: as MarkManager
+
+    usecase "Create a Student" as CS
+    usecase "Modify a Student" as ModS
+    usecase "Remove a Student" as RemS
+    usecase "Get Student" as GS
+    usecase "Verify Student Exists" as VSE
+
+    usecase "Create a Course" as CC
+    usecase "Modify a Course" as ModC
+    usecase "Remove a Course" as RemC
+    usecase "Get Course" as GC
+    usecase "Verify Course Exists" as VCE
+
+    usecase "Mark a Student" as MarkS
+    usecase "Modify a Mark" as ModM
+    usecase "Remove a Mark" as RemM
+    usecase "Get Mark" as GM
+    usecase "Verify Mark Exists" as VME
+}
+
+User --> StudentManager
+User --> CourseManager
+User --> MarkManager
+
+StudentManager --> CS
+StudentManager --> ModS
+StudentManager --> RemS
+StudentManager --> GS
+StudentManager --> VSE
+
+CourseManager --> CC
+CourseManager --> ModC
+CourseManager --> RemC
+CourseManager --> GC
+CourseManager --> VCE
+
+MarkManager --> MarkS
+MarkManager --> ModM
+MarkManager --> RemM
+MarkManager --> GM
+MarkManager --> VME
+
+VSE --> CS : <<include>>
+GS --> ModS : <<include>>
+GS --> RemS : <<include>>
+
+VCE --> CC : <<include>>
+GC --> ModC : <<include>>
+GC --> RemC : <<include>>
+
+VME --> MarkS : <<include>>
+GM --> ModM : <<include>>
+GM --> RemM : <<include>>
+
+@enduml
+</details>
+
 # Testing
 ## Blackbox
 PLACEHOLDER
