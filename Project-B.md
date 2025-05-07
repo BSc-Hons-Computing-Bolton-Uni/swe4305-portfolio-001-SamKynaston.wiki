@@ -207,6 +207,8 @@ classDiagram
 </details>
 
 ## Use-Case Diagram
+![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectB/Screenshots/Design/Usecase%20Diagram.png)
+
 <details>
     <summary>🚀 Click to view the UML for this!</summary>
 
