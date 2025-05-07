@@ -209,6 +209,7 @@ classDiagram
 ## Use-Case Diagram
 <details>
     <summary>🚀 Click to view the UML for this!</summary>
+
 @startuml
 
 :User: as User
