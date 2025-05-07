@@ -277,9 +277,8 @@ GM --> RemM : <<include>>
 @enduml
 </details>
 
-# Testing
-## Unit Testing
+# Unit Testing
 PLACEHOLDER
 
-## Blackbox
+# Blackbox Testing
 PLACEHOLDER
