@@ -20,20 +20,7 @@ number of times the song has been played.
 ⛔️ **Custom Data Must Be Used!**
 
 ## Artists
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Artist Name</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>ID</td>
-      <td>ARIST NAME</td>
-    </tr>
-  </tbody>
-</table>
+<table> <thead> <tr> <th>ID</th> <th>Artist Name</th> </tr> </thead> <tbody> <tr><td>1</td><td>The Weeknd</td></tr> <tr><td>2</td><td>Ed Sheeran</td></tr> <tr><td>3</td><td>Post Malone</td></tr> <tr><td>4</td><td>Harry Styles</td></tr> <tr><td>5</td><td>Lewis Capaldi</td></tr> <tr><td>6</td><td>Imagine Dragons</td></tr> <tr><td>7</td><td>Justin Bieber</td></tr> <tr><td>8</td><td>Billie Eilish</td></tr> <tr><td>9</td><td>Drake</td></tr> <tr><td>10</td><td>Coldplay</td></tr> </tbody> </table>
 
 ## Songs
 <table> <thead> <tr> <th>ID</th> <th>Song Name</th> <th>Artist</th> <th>Plays</th> </tr> </thead> <tbody> <tr><td>1</td><td>Blinding Lights</td><td>The Weeknd</td><td>4.82B</td></tr> <tr><td>2</td><td>Shape of You</td><td>Ed Sheeran</td><td>4.34B</td></tr> <tr><td>3</td><td>Sunflower</td><td>Post Malone & Swae Lee</td><td>3.80B</td></tr> <tr><td>4</td><td>As It Was</td><td>Harry Styles</td><td>3.86B</td></tr> <tr><td>5</td><td>Someone You Loved</td><td>Lewis Capaldi</td><td>3.89B</td></tr> <tr><td>6</td><td>Believer</td><td>Imagine Dragons</td><td>3.42B</td></tr> <tr><td>7</td><td>Stay</td><td>The Kid Laroi & Justin Bieber</td><td>3.54B</td></tr> <tr><td>8</td><td>Bad Guy</td><td>Billie Eilish</td><td>2.72B</td></tr> <tr><td>9</td><td>One Dance</td><td>Drake ft. Wizkid & Kyla</td><td>3.62B</td></tr> <tr><td>10</td><td>Yellow</td><td>Coldplay</td><td>2.99B</td></tr> </tbody> </table>
