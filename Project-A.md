@@ -32,42 +32,6 @@ number of times the song has been played.
       <td>1</td>
       <td>Luna Shadows</td>
     </tr>
-    <tr>
-      <td>2</td>
-      <td>Neon Mirage</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Echo Phantom</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Synth Horizon</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Velvet Echoes</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>Astral Drift</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>Celeste Nova</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>Serenity Waves</td>
-    </tr>
-    <tr>
-      <td>9</td>
-      <td>Crimson Tide</td>
-    </tr>
-    <tr>
-      <td>10</td>
-      <td>Starlight Reverie</td>
-    </tr>
   </tbody>
 </table>
 
@@ -87,60 +51,6 @@ number of times the song has been played.
       <td>Midnight Echo</td>
       <td>Luna Shadows</td>
       <td>3200</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>Neon Dreams</td>
-      <td>Neon Mirage</td>
-      <td>2800</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Lost in Time</td>
-      <td>Echo Phantom</td>
-      <td>3500</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>Electric Pulse</td>
-      <td>Synth Horizon</td>
-      <td>2900</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Echoes of You</td>
-      <td>Velvet Echoes</td>
-      <td>3100</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>Shattered Illusions</td>
-      <td>Astral Drift</td>
-      <td>3300</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>Celestial Voyage</td>
-      <td>Celeste Nova</td>
-      <td>3700</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>Waves of Serenity</td>
-      <td>Serenity Waves</td>
-      <td>3000</td>
-    </tr>
-    <tr>
-      <td>9</td>
-      <td>Crimson Horizon</td>
-      <td>Crimson Tide</td>
-      <td>3400</td>
-    </tr>
-    <tr>
-      <td>10</td>
-      <td>Starlit Reverie</td>
-      <td>Starlight Reverie</td>
-      <td>3600</td>
     </tr>
   </tbody>
 </table>
