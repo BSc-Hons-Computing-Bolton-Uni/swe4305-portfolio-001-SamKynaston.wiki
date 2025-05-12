@@ -381,4 +381,83 @@ This is a console-based application that should allow the user to:
 <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png"/>
 
 # Blackbox Testing
-PLACEHOLDER
+<table>
+   <tr>
+       <th>Test ID</th>
+       <th>Description</th>
+       <th>Expected Result</th>
+       <th>Real Result</th>
+   </tr>
+   <tr>
+       <td>1</td>
+       <td>Create 3 students with valid names.</td>
+       <td>3 students are successfully created and stored.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>2</td>
+       <td>Enter 0 or a negative number for number of students.</td>
+       <td>Input is rejected; user is prompted again.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>3</td>
+       <td>Enter a forename or surname longer than 32 characters.</td>
+       <td>Input is rejected with a validation message.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>4</td>
+       <td>Create a course with valid code and name.</td>
+       <td>Course is successfully created and stored.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>5</td>
+       <td>Enter empty or over-length course code or name.</td>
+       <td>Input is rejected with a validation message.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>6</td>
+       <td>Create a module and assign to a valid course.</td>
+       <td>Module is created and linked to the course.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>7</td>
+       <td>Select "Student Management" with no students in repository.</td>
+       <td>No student is selected; menu returns gracefully.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>8</td>
+       <td>Delete a student and verify removal from all courses.</td>
+       <td>Student is removed from repository and all linked courses.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>9</td>
+       <td>Add a student to a course where they are not already enrolled.</td>
+       <td>Student is added to the selected course.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>10</td>
+       <td>Remove a student from a course they are enrolled in.</td>
+       <td>Student is no longer listed under that course.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>11</td>
+       <td>Update a module’s name, code, and mandatory status.</td>
+       <td>Module details are updated accordingly.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>12</td>
+       <td>Set a mark for a student in a module.</td>
+       <td>Mark is stored and visible in the grade profile.</td>
+       <td></td>
+   </tr>
+</table>
