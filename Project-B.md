@@ -381,7 +381,7 @@ This is a console-based application that should allow the user to:
 <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png"/>
 
 <h2>Blackbox Testing</h2>
-<table border="1" cellpadding="6" cellspacing="0">
+<table>
   <tr>
     <th>Test ID</th>
     <th>Description</th>
@@ -475,7 +475,7 @@ This is a console-based application that should allow the user to:
     <td>Update a module’s name, code, and mandatory status.</td>
     <td>Module details are updated accordingly.</td>
     <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/11.png" /></td>
-    <td>Name is successfully updated to "LOL"/td>
+    <td>Name is successfully updated to "LOL"</td>
   </tr>
 
   <tr>
