@@ -136,3 +136,89 @@ number of times the song has been played.
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectA/Screenshots/Testing/Unit%20Test%20Results.png)
 
 # Blackbox Testing
+<table>
+   <tr>
+       <th>Test ID</th>
+       <th>Description</th>
+       <th>Expected Result</th>
+       <th>Real Result</th>
+   </tr>
+   <tr>
+       <td>1</td>
+       <td>Run the program and choose to initialise the playlist.</td>
+       <td>Playlist is created and available for management.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>2</td>
+       <td>Select "View All Songs".</td>
+       <td>All songs from the sample list are displayed.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>3</td>
+       <td>View songs with more than 3.5 billion plays.</td>
+       <td>Only songs with plays &gt; 3.5B are displayed.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>4</td>
+       <td>Add a new song with valid inputs.</td>
+       <td>New song appears in the songs list.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>5</td>
+       <td>Remove an existing song.</td>
+       <td>Song is deleted from the songs list.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>6</td>
+       <td>Add a new artist with a valid name.</td>
+       <td>Artist is added to the list of artists.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>7</td>
+       <td>Remove an existing artist.</td>
+       <td>Artist is removed from the list.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>8</td>
+       <td>Manage playlist: View songs in the playlist.</td>
+       <td>Songs currently in the playlist are shown.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>9</td>
+       <td>Manage playlist: Add a song not already in playlist.</td>
+       <td>Song is added to the playlist.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>10</td>
+       <td>Manage playlist: Attempt to add a duplicate song.</td>
+       <td>Song is not listed as an option (already added).</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>11</td>
+       <td>Manage playlist: Remove a song from the playlist.</td>
+       <td>Song is removed from the playlist only.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>12</td>
+       <td>Select option 0 from main menu to terminate the program.</td>
+       <td>Program exits cleanly.</td>
+       <td></td>
+   </tr>
+   <tr>
+       <td>13</td>
+       <td>Input a value higher than menu options.</td>
+       <td>Error message is shown and menu re-prompts.</td>
+       <td></td>
+   </tr>
+</table>
