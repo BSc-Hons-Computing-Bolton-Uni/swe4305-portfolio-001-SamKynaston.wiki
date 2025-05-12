@@ -387,6 +387,7 @@ This is a console-based application that should allow the user to:
        <th>Description</th>
        <th>Expected Result</th>
        <th>Real Result</th>
+       <th>Description</th>
    </tr>
    <tr>
        <td>1</td>
