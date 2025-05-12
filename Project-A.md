@@ -183,53 +183,62 @@ number of times the song has been played.
            <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/5-1.png" alt="Test 5-1">
            <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/5-2.png" alt="Test 5-2">
        </td>
+       <td>Song with ID 11 is removed as seen in the second screenshot. Could make the process more transparent in the future by providing a message signifying song deletion.</td>
    </tr>
    <tr>
        <td>6</td>
        <td>Add a new artist with a valid name.</td>
        <td>Artist is added to the list of artists.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/6.png" alt="Test 6"></td>
+       <td>Artist with name John Smith is created successfully as seen in the screenshot. In the future, could provide a message signifying completion.</td>
    </tr>
    <tr>
        <td>7</td>
        <td>Remove an existing artist.</td>
        <td>Artist is removed from the list.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/7.png" alt="Test 7"></td>
+       <td>Removed Artist with ID 11 (John Smith, created above) successfully. In the future however, I could implement a message to make such clearer.</td>
    </tr>
    <tr>
        <td>8</td>
        <td>Manage playlist: View songs in the playlist.</td>
        <td>Songs currently in the playlist are shown.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/8.png" alt="Test 8"></td>
+       <td>When the playlist is just initialised, it will display an error stating that the playlist is empty.</td>
    </tr>
    <tr>
        <td>9</td>
        <td>Manage playlist: Add a song not already in playlist.</td>
        <td>Song is added to the playlist.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/9.png" alt="Test 9"></td>
+       <td>However, when a song is added, it'll display the song(s) in the playlist instead of the error.</td>
    </tr>
    <tr>
        <td>10</td>
        <td>Manage playlist: Attempt to add a duplicate song.</td>
        <td>Song is not listed as an option (already added).</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/10.png" alt="Test 10"></td>
+       <td>It's virtually impossible for the user to add a duplicate song because songs that are already in a playlist do not show in the menu.</td>
    </tr>
    <tr>
        <td>11</td>
        <td>Manage playlist: Remove a song from the playlist.</td>
        <td>Song is removed from the playlist only.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/11.png" alt="Test 11"></td>
+       <td>Removes successfully and goes back to the playlist management menu. In the future, I could implement a message signifying removal.</td>
    </tr>
    <tr>
        <td>12</td>
        <td>Select option 0 from main menu to terminate the program.</td>
        <td>Program exits cleanly.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/12.png" alt="Test 12"></td>
+       <td>Program terminates gracefully.</td>
    </tr>
    <tr>
        <td>13</td>
        <td>Input a value higher than menu options.</td>
        <td>Error message is shown and menu re-prompts.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/13.png" alt="Test 13"></td>
+       <td>When selecting a value greater than the amount of options in the menu, it'll simply just repeat. In the future, I could implement a message signifying such.</td>
    </tr>
 </table>
