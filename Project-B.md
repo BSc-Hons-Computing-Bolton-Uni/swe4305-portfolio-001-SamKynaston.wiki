@@ -365,10 +365,20 @@ MarkManager --> Repository
 
 <h3>Student.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Student.Java%20(1).png" width
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Student.Java%20(1).png" width="400"/>
+</p>
 
 # Unit Testing
-PLACEHOLDER
+## Code
+<p>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/1.png" width="250"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/2.png" width="250"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/3.png" width="250"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/4.png" width="250"/>
+</p>
+
+## Results
+<img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png" width="400"/>
 
 # Blackbox Testing
 PLACEHOLDER
