@@ -142,24 +142,28 @@ number of times the song has been played.
        <th>Description</th>
        <th>Expected Result</th>
        <th>Real Result</th>
+       <th>Description</th>
    </tr>
    <tr>
        <td>1</td>
        <td>Run the program and choose to initialise the playlist.</td>
        <td>Playlist is created and available for management.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/1.png" alt="Test 1"></td>
+       <td>Playlist initialises fine as signified by the menu reposting itself. In the future, a message could be sent to clarify creation further.</td>
    </tr>
    <tr>
        <td>2</td>
        <td>Select "View All Songs".</td>
        <td>All songs from the sample list are displayed.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/2.png" alt="Test 2"></td>
+       <td>All songs are listed based on the order they were created in.</td>
    </tr>
    <tr>
        <td>3</td>
        <td>View songs with more than 3.5 billion plays.</td>
        <td>Only songs with plays &gt; 3.5B are displayed.</td>
        <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/3.png" alt="Test 3"></td>
+       <td>Songs with more than 3.5 billion plays are listed while the rest are ignored. In the future, could make it so there's colour differences per each value to make things look clearer.
    </tr>
    <tr>
        <td>4</td>
@@ -169,6 +173,7 @@ number of times the song has been played.
            <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/4-1.png" alt="Test 4-1">
            <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Testing/Blackbox/4-2.png" alt="Test 4-2">
        </td>
+       <td>Song "Test" is created with 4,000,000 views and its Artist set to Swae Lee. As seen in the second screenshot, it lists properly in the songs list.</td>
    </tr>
    <tr>
        <td>5</td>
