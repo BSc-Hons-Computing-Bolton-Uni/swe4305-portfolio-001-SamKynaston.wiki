@@ -381,84 +381,111 @@ This is a console-based application that should allow the user to:
 <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png"/>
 
 <h2>Blackbox Testing</h2>
-<table>
-   <tr>
-       <th>Test ID</th>
-       <th>Description</th>
-       <th>Expected Result</th>
-       <th>Real Result</th>
-       <th>Description of Result</th>
-   </tr>
-   <tr>
-       <td>1</td>
-       <td>Create 3 students with valid names.</td>
-       <td>3 students are successfully created and stored.</td>
-       <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/1.png"/></td>
-   </tr>
-   <tr>
-       <td>2</td>
-       <td>Enter 0 or a negative number for number of students.</td>
-       <td>Input is rejected; user is prompted again.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>3</td>
-       <td>Enter a forename or surname longer than 32 characters.</td>
-       <td>Input is rejected with a validation message.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>4</td>
-       <td>Create a course with valid code and name.</td>
-       <td>Course is successfully created and stored.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>5</td>
-       <td>Enter empty or over-length course code or name.</td>
-       <td>Input is rejected with a validation message.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>6</td>
-       <td>Create a module and assign to a valid course.</td>
-       <td>Module is created and linked to the course.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>7</td>
-       <td>Select "Student Management" with no students in repository.</td>
-       <td>No student is selected; menu returns gracefully.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>8</td>
-       <td>Delete a student and verify removal from all courses.</td>
-       <td>Student is removed from repository and all linked courses.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>9</td>
-       <td>Add a student to a course where they are not already enrolled.</td>
-       <td>Student is added to the selected course.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>10</td>
-       <td>Remove a student from a course they are enrolled in.</td>
-       <td>Student is no longer listed under that course.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>11</td>
-       <td>Update a module’s name, code, and mandatory status.</td>
-       <td>Module details are updated accordingly.</td>
-       <td></td>
-   </tr>
-   <tr>
-       <td>12</td>
-       <td>Set a mark for a student in a module.</td>
-       <td>Mark is stored and visible in the grade profile.</td>
-       <td></td>
-   </tr>
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr>
+    <th>Test ID</th>
+    <th>Description</th>
+    <th>Expected Result</th>
+    <th>Real Result</th>
+    <th>Description of Result</th>
+  </tr>
+
+  <tr>
+    <td>1</td>
+    <td>Create 3 students with valid names.</td>
+    <td>3 students are successfully created and stored.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/1.png" /></td>
+    <td>All three students created successfully. In the future, I could implement a message signifying completion.</td>
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Enter 0 or a negative number for number of students.</td>
+    <td>Input is rejected; user is prompted again.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/2.png" /></td>
+    <td>As seen, inputting 0 or a minus number leads to an out-of-range error message.</td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Enter a forename or surname longer than 32 characters.</td>
+    <td>Input is rejected with a validation message.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/3.png" /></td>
+    <td>Inputting a value with more than 32 characters leads to an error stating such.</td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Create a course with valid code and name.</td>
+    <td>Course is successfully created and stored.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/4.png" /></td>
+    <td>Successful creation. Could implement a message signifying completion.</td>
+  </tr>
+
+  <tr>
+    <td>5</td>
+    <td>Enter empty or over-length course code or name.</td>
+    <td>Input is rejected with a validation message.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/5.png" /></td>
+    <td>Created successfully which is not what was expected. Fixed by modifying the code to disallow spaces and setting the minimum character count to 1.</td>
+  </tr>
+
+  <tr>
+    <td>6</td>
+    <td>Create a module and assign to a valid course.</td>
+    <td>Module is created and linked to the course.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/6.png" /></td>
+    <td>Module called "TEST" is created successfully and assigned to BSc (Hons) Computing (G400).</td>
+  </tr>
+
+  <tr>
+    <td>7</td>
+    <td>Select "Student Management" with no students in repository.</td>
+    <td>No student is selected; menu returns gracefully.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/7.png" /></td>
+    <td>Asks the user to select a student but the only option is an exit option. In the future, could add a message stating that there's no students and not perform the action.</td>
+  </tr>
+
+  <tr>
+    <td>8</td>
+    <td>Delete a student and verify removal from all courses.</td>
+    <td>Student is removed from repository and all linked courses.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/8.png" /></td>
+    <td>Student successfully deleted and removed from all courses.</td>
+  </tr>
+
+  <tr>
+    <td>9</td>
+    <td>Add a student to a course where they are not already enrolled.</td>
+    <td>Student is added to the selected course.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/9.png" /></td>
+    <td>Student successfully enrolled into the course.</td>
+  </tr>
+
+  <tr>
+    <td>10</td>
+    <td>Remove a student from a course they are enrolled in.</td>
+    <td>Student is no longer listed under that course.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/10.png" /></td>
+    <td>Student removed from course successfully.</td>
+  </tr>
+
+  <tr>
+    <td>11</td>
+    <td>Update a module’s name, code, and mandatory status.</td>
+    <td>Module details are updated accordingly.</td>
+    <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/11.png" /></td>
+    <td>Name is successfully updated to "LOL"/td>
+  </tr>
+
+  <tr>
+    <td>12</td>
+    <td>Set a mark for a student in a module.</td>
+    <td>Mark is stored and visible in the grade profile.</td>
+    <td>
+      <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/12-1.png" /><br />
+      <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/12-2.png" />
+    </td>
+    <td>Mark updated, however, it appears as though there's multiple other marks. Fixed by making student deletions remove all their marks in the repository.</td>
+  </tr>
 </table>
