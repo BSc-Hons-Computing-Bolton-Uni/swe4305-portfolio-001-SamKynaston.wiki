@@ -30,11 +30,11 @@ This is a console-based application that should allow the user to:
 <details>
     <summary>🚀 Click to View the UML Code for this</summary>
 
----
-title: Project B - Student Performance (Complete Class Diagram)
----
+    ---
+    title: Project B - Student Performance (Complete Class Diagram)
+    ---
 
-classDiagram
+    classDiagram
     class Main {
         +ArrayList~Student~ Students
         +ArrayList~Module~ Modules
