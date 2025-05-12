@@ -380,8 +380,7 @@ This is a console-based application that should allow the user to:
 ## Results
 <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png"/>
 
-# Blackbox Testing
-
+<h2>Blackbox Testing</h2>
 <table>
    <tr>
        <th>Test ID</th>
@@ -394,7 +393,7 @@ This is a console-based application that should allow the user to:
        <td>1</td>
        <td>Create 3 students with valid names.</td>
        <td>3 students are successfully created and stored.</td>
-       <td></td>
+       <td><img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Blackbox/1.png"/></td>
    </tr>
    <tr>
        <td>2</td>
