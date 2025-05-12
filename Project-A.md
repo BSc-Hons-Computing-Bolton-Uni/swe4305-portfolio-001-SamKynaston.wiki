@@ -142,7 +142,7 @@ number of times the song has been played.
        <th>Description</th>
        <th>Expected Result</th>
        <th>Real Result</th>
-       <th>Description</th>
+       <th>Description of Result</th>
    </tr>
    <tr>
        <td>1</td>
