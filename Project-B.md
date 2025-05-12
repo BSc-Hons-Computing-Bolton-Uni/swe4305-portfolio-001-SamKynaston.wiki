@@ -10,22 +10,72 @@ This is a console-based application that should allow the user to:
 - Calculate and display student grades based on predefined grading criteria;
 - Calculate the mean mark, minimum mark and maximum mark for each module
 - Display a grade profile (the percentage of students obtaining each grade) per module
+
 # Sample Data
 ## Mark Scheme
+
 | Mark Range | Grade | Classification        |
 |------------|-------|-----------------------|
-| 70-100     | A     | First Class           |
-| 60-69      | B     | Upper Second Class    |
-| 50-59      | C     | Lower Second Class    |
-| 40-49      | D     | Third Class           |
-| 0-39       | F     | Fail                  |
+| 70–100     | A     | First Class           |
+| 60–69      | B     | Upper Second Class    |
+| 50–59      | C     | Lower Second Class    |
+| 40–49      | D     | Third Class           |
+| 0–39       | F     | Fail                  |
+
+---
+
 ## Courses
-## Modules
-## Students
+
+| Code  | Name                  |
+|-------|-----------------------|
+| G400  | BSc (Hons) Computing  |
+
+---
+
+## Modules for Course G400 (BSc (Hons) Computing)
+
+### Mandatory Modules
+
+| Code     | Name                               |
+|----------|------------------------------------|
+| COM4301  | Maths for Computing                |
+| COM4302  | Computer Science Fundamentals      |
+| SWE4303  | Computing Infrastructure           |
+| SWE4304  | Databases                          |
+| SWE4305  | Object Oriented Programming        |
+| SWE5306  | Systems Analysis and Design        |
+| SWE5307  | Web Design and Programming         |
+| SWE5308  | Cloud Technologies                 |
+| COM6300  | Research and Professional Issues   |
+| COM6301  | Undergraduate Project              |
+| SWE6304  | Emerging Technologies              |
+
+### Optional Modules
+
+| Code     | Name                               |
+|----------|------------------------------------|
+| SWE5304  | Advanced Databases and Big Data    |
+| SEC5304  | Advanced Operating Systems         |
+| AIN5301  | Introduction to AI                 |
+| AIN6301  | Natural Language Processing        |
+| SEC6302  | Information Security Management    |
+| SEC6305  | Operations Management              |
+| SWE6302  | Applied Machine Learning           |
+| SWE6303  | Software Quality Management        |
+
+---
+
+## Students Enrolled
+
+| Forename | Surname    | Enrolled Course         |
+|----------|------------|-------------------------|
+| Sam      | Kynaston   | BSc (Hons) Computing    |
+| Melissa  | Stephens   | BSc (Hons) Computing    |
+
+
 # Design Work
 ## Class Diagram
 ![](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/blob/main/Projects/ProjectB/Screenshots/Design/Class%20Diagram.png)
-
 
 <details>
     <summary>🚀 Click to View the UML Code for this</summary>
