@@ -92,8 +92,6 @@ number of times the song has been played.
     Playlist (ArrayClass<Song>)
 
 # Classes
-<h2>Classes</h2>
-
 <h3>Artist Class</h3>
 <p>
   <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectA/Screenshots/Classes/Screenshot%202025-03-04%20at%2013.29.48.png" width="400"/>
