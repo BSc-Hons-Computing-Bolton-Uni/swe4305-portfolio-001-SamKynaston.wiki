@@ -22,15 +22,11 @@ This is a console-based application that should allow the user to:
 | 40–49      | D     | Third Class           |
 | 0–39       | F     | Fail                  |
 
----
-
 ## Courses
 
 | Code  | Name                  |
 |-------|-----------------------|
 | G400  | BSc (Hons) Computing  |
-
----
 
 ## Modules for Course G400 (BSc (Hons) Computing)
 
@@ -62,8 +58,6 @@ This is a console-based application that should allow the user to:
 | SEC6305  | Operations Management              |
 | SWE6302  | Applied Machine Learning           |
 | SWE6303  | Software Quality Management        |
-
----
 
 ## Students Enrolled
 
