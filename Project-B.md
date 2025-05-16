@@ -533,3 +533,6 @@ This is a console-based application that should allow the user to:
     <td>Mark updated, however, it appears as though there's multiple other marks. Fixed by making student deletions remove all their marks in the repository.</td>
   </tr>
 </table>
+
+## Video Presentation
+[![Watch the video](https://img.youtube.com/vi/yvKyatqJ7nI/0.jpg)](https://youtu.be/yvKyatqJ7nI)
