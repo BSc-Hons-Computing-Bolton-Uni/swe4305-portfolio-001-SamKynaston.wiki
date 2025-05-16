@@ -534,7 +534,6 @@ This is a console-based application that should allow the user to:
   </tr>
 </table>
 
-# Video Presentation
 <iframe width="640" height="360"
   src="https://www.youtube.com/embed/yvKyatqJ7nI"
   title="Project B Video Presentation"
