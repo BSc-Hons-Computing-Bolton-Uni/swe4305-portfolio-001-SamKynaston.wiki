@@ -18,6 +18,16 @@ basic principles of object-oriented program programming & design **(LO1)**
 
 ## 🗒️ Page List (in order)
 * [Marking Criteria](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Learning-Outcomes)
+* [OOP Principles Research](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles)
+  
+  * [Brief](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#brief)
+  * [Assignment](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#assignment)
+  * [Terminology](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#terminology)
+  * [Encapsulation](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#encapsulation)
+  * [Inheritance](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#inheritance)
+  * [Polymorphism](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#polymorphism)
+  * [Abstraction](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/OOP-Principles#abstraction)
+
 * [Logbook](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook)
 
   * [Task One](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-one)
@@ -39,3 +49,15 @@ basic principles of object-oriented program programming & design **(LO1)**
   * [Relation Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#relation-diagram)
   * [Data Structure](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#data-structure)
   * [Classes](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#classes)
+  * [Unit Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#unit-testing)
+  * [Blackbox Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#blackbox-testing)
+  * [Video Presentation](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#video-presentation)
+
+* [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B)
+  
+  * [Project Brief](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#project-brief)
+  * [Sample Data](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#sample-data)
+  * [Design Work](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#design-work)
+  * [Classes](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#classes)
+  * [Unit Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#unit-testing)
+  * [Blackbox Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#blackbox-testing)
