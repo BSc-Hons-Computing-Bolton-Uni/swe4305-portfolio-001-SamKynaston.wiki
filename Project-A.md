@@ -243,5 +243,17 @@ number of times the song has been played.
    </tr>
 </table>
 
+# Evaluation
+
+- I think that by implementing the ability to save playlists to JSON files, I would've saved the user a lot of time by not having them redo their playlists each time the application was restarted. 
+
+- By linking songs to real MP3 files, I could've implemented a way for the system to launch those files in the user's default music player. This would've made the program far more functional and would've allowed the user to actually listen to songs.
+
+- I could've implemented a dedicated menuing system with the ability to go back, forward or home. This would've mediated one of the worst issues with navigating through console apps: inputs. I could've also linked it to the arrow keys as shortcuts. I believe this would've made the app significantly easier to use for the user and would've saved them a lot of time.
+
+- I could've allowed the user to rename playlists and have multiple at once. This would've been a quality of life feature that would've allowed the user to store music in different playlists based on theme, name, etc. I could've then added a way to allow the user to share that JSON to their friends so they can exchange playlists. This would've emulated a social feature of other playlist apps and would've made the app far more social and relatable.
+
+- User accounts! I could've added a way for users to have their own user accounts linked with their unique playlists. I could've then stored such details in a database or locally in a JSON (with a hashed password). This would've then allowed the app to have been used by multiple people in the same household who may use the device.
+
 # Video Presentation
 [![Watch the video](https://img.youtube.com/vi/axXd9TSw4Z4/0.jpg)](https://youtu.be/axXd9TSw4Z4)
