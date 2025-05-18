@@ -22,3 +22,17 @@ In Project B, I wrote a menuing system. I structured the system around the idea 
 to launch selection menus. SelectionMenus returned T (defining any class, such as a Student for StudentSelection). In the future, more planning could be done beforehand to prevent significant rewrites that could waste a lot of time. If I had the time, I would've linked this console app to an SQL database, building upon the databases module I did previously. 
 
 Project A was rather limited. I only really had four classes and no real significant inherited or polymorphic behaviours. However, I believe my implementation of abstraction and encapsulation made up for it as it allowed me to significantly simplify the main program. Furthermore, I also believe that my playlist class simplified my app even further as it allows me to create as many as I want, which improves extendability and maintainability. If I had the time, I would've linked the project to real MP3 files or outputted the playlist to a real JSON file and allowed the user to select one when the system first launched.
+
+# Sources
+## Websites
+FreeCodeCamp, Object-oriented programming basics (OOP): Classes and objects in Java, available at: https://www.freecodecamp.org/news/object-oriented-programming-basics-oop-classes-and-objects-in-java/
+Stackify, OOP Concept for Beginners: What is Encapsulation?, available at: https://stackify.com/oop-concept-for-beginners-what-is-encapsulation/
+W3Schools, Java Encapsulation, available at: https://www.w3schools.com/java/java_encapsulation.asp
+GeeksforGeeks, Encapsulation in Java, available at: https://www.geeksforgeeks.org/encapsulation-in-java/
+Oracle, Access Control, available at: https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
+Stackify, OOP Concept Inheritance, available at: https://stackify.com/oop-concept-inheritance/
+Stackify, OOP Concept Polymorphism, available at: https://stackify.com/oop-concept-polymorphism/
+Stackify, OOP Concept Abstraction, available at: https://stackify.com/oop-concept-abstraction/
+
+## Academic Books
+Lethbridge, T. C., & Laganière, R. (n.d.). Object-oriented Software Engineering: Practical Software Development Using UML and Java. McGraw-Hill College.
