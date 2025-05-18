@@ -52,6 +52,7 @@ basic principles of object-oriented program programming & design **(LO1)**
   * [Unit Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#unit-testing)
   * [Blackbox Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#blackbox-testing)
   * [Video Presentation](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#video-presentation)
+  * [Evaluation](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A#evaluation)
 
 * [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B)
   
@@ -61,6 +62,7 @@ basic principles of object-oriented program programming & design **(LO1)**
   * [Classes](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#classes)
   * [Unit Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#unit-testing)
   * [Blackbox Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#blackbox-testing)
+  * [Evaluation](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-B#evaluation)
 
 * [Review](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Review)
 
