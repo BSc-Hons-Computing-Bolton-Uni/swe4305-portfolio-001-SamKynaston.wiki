@@ -21,7 +21,7 @@ Object-Orientated Programming is programming paradigm that simplifies the develo
 
 **Attribute** - an attribute is essentially a variable that’s exclusive to an object. You could describe an attribute like a characteristic, a variable that describes part of the object. Using the example above, we all have eyes, however, some have blue eyes while others have green eyes or brown.
 
-**Method** - a method describes an action that the class can perform. A method is able to take in arguments and return information. As an example, most humans are able to walk, run, eat, et-cetera. Running and walking requires some level of fitness or energy.
+**Method** - a method describes an action that the class can perform. A method is able to take in arguments and return information. As an example, most humans are able to walk, run, eat, et-cetera. Running and walking requires some level of fitness or energy before the actions can be performed (parameters/arguments).
 
 ---
 
