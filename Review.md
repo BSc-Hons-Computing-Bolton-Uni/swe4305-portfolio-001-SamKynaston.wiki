@@ -26,12 +26,19 @@ Project A was rather limited. I only really had four classes and no real signifi
 # Sources
 ## Websites
 FreeCodeCamp, Object-oriented programming basics (OOP): Classes and objects in Java, available at: https://www.freecodecamp.org/news/object-oriented-programming-basics-oop-classes-and-objects-in-java/
+
 Stackify, OOP Concept for Beginners: What is Encapsulation?, available at: https://stackify.com/oop-concept-for-beginners-what-is-encapsulation/
+
 W3Schools, Java Encapsulation, available at: https://www.w3schools.com/java/java_encapsulation.asp
+
 GeeksforGeeks, Encapsulation in Java, available at: https://www.geeksforgeeks.org/encapsulation-in-java/
+
 Oracle, Access Control, available at: https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
+
 Stackify, OOP Concept Inheritance, available at: https://stackify.com/oop-concept-inheritance/
+
 Stackify, OOP Concept Polymorphism, available at: https://stackify.com/oop-concept-polymorphism/
+
 Stackify, OOP Concept Abstraction, available at: https://stackify.com/oop-concept-abstraction/
 
 ## Academic Books
