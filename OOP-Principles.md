@@ -2,7 +2,7 @@
 👉 LO1: Summarise the basic principles of object-orientated program design
 
 # Brief
-```👉 Write a brief report of at least 1000 words investigating the core principles of object-oriented programming
+``` Write a brief report of at least 1000 words investigating the core principles of object-oriented programming
 & design, with the aim of the research to gain a clear understanding of these principles and their practical
 applications in software development.```
 
