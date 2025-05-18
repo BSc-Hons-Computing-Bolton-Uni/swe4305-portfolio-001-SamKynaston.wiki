@@ -1,6 +1,7 @@
 # Learning Objectives
 👉 LO1: Summarise the basic principles of object-orientated program design
 
+# Assignment
 Object-Orientated Programming is programming paradigm that simplifies the development of software by organising complex systems around “objects” which combine data and behaviours, mimicking real world objects. This report will define basic terms so the report is accessible to any reader and will explore the four core pillars of OOP: Encapsulation, Inheritance, Polymorphism and Abstraction.
 
 ---
