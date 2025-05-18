@@ -2,9 +2,7 @@
 👉 LO1: Summarise the basic principles of object-orientated program design
 
 # Brief
-``` Write a brief report of at least 1000 words investigating the core principles of object-oriented programming
-& design, with the aim of the research to gain a clear understanding of these principles and their practical
-applications in software development.```
+``` Write a brief report of at least 1000 words investigating the core principles of object-oriented programming & design, with the aim of the research to gain a clear understanding of these principles and their practical applications in software development.```
 
 # Assignment
 Object-Orientated Programming is programming paradigm that simplifies the development of software by organising complex systems around “objects” which combine data and behaviours, mimicking real world objects. This report will define basic terms so the report is accessible to any reader and will explore the four core pillars of OOP: Encapsulation, Inheritance, Polymorphism and Abstraction.
