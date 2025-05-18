@@ -426,7 +426,7 @@ This is a console-based application that should allow the user to:
 ## Results
 <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/Results.png"/>
 
-<h2>Blackbox Testing</h2>
+# Blackbox Testing
 <table>
   <tr>
     <th>Test ID</th>
