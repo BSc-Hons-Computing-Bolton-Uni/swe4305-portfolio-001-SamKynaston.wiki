@@ -25,21 +25,21 @@ Project A was rather limited. I only really had four classes and no real signifi
 
 # Sources
 ## Websites
-FreeCodeCamp, Object-oriented programming basics (OOP): Classes and objects in Java, available at: https://www.freecodecamp.org/news/object-oriented-programming-basics-oop-classes-and-objects-in-java/
+freeCodeCamp.org. (2023). Object Oriented Programming Basics – OOP, Classes, and Objects in Java. [online] Available at: https://www.freecodecamp.org/news/object-oriented-programming-basics-oop-classes-and-objects-in-java/.
+‌
+Janssen, T. (2023). OOP Concept for Beginners: What is Encapsulation. [online] Stackify. Available at: https://stackify.com/oop-concept-for-beginners-what-is-encapsulation/.
 
-Stackify, OOP Concept for Beginners: What is Encapsulation?, available at: https://stackify.com/oop-concept-for-beginners-what-is-encapsulation/
-
-W3Schools, Java Encapsulation, available at: https://www.w3schools.com/java/java_encapsulation.asp
-
-GeeksforGeeks, Encapsulation in Java, available at: https://www.geeksforgeeks.org/encapsulation-in-java/
-
-Oracle, Access Control, available at: https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
-
-Stackify, OOP Concept Inheritance, available at: https://stackify.com/oop-concept-inheritance/
-
-Stackify, OOP Concept Polymorphism, available at: https://stackify.com/oop-concept-polymorphism/
-
-Stackify, OOP Concept Abstraction, available at: https://stackify.com/oop-concept-abstraction/
-
+w3schools (2019). Java Encapsulation and Getters and Setters. [online] W3schools.com. Available at: https://www.w3schools.com/java/java_encapsulation.asp.
+‌
+geeksforgeeks (2017). Encapsulation in Java - GeeksforGeeks. [online] GeeksforGeeks. Available at: https://www.geeksforgeeks.org/encapsulation-in-java/.
+‌
+Oracle (n.d.). Controlling Access to Members of a Class (The JavaTM Tutorials > Learning the Java Language > Classes and Objects). [online] docs.oracle.com. Available at: https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html.
+‌
+JANSSEN, T. (2017). OOP Concept for Beginners: What is Inheritance? [online] Stackify. Available at: https://stackify.com/oop-concept-inheritance/.
+‌
+Janssen, T. (2021). OOP Concepts for Beginners: What is Polymorphism. [online] Stackify. Available at: https://stackify.com/oop-concept-polymorphism/.
+‌
+Janssen, T. (2023). OOP Concept for Beginners: What is Abstraction? [online] Stackify. Available at: https://stackify.com/oop-concept-abstraction/.
+‌
 ## Academic Books
 Lethbridge, T. C., & Laganière, R. (n.d.). Object-oriented Software Engineering: Practical Software Development Using UML and Java. McGraw-Hill College.
