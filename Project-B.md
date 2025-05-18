@@ -535,3 +535,14 @@ This is a console-based application that should allow the user to:
     <td>Mark updated, however, it appears as though there's multiple other marks. Fixed by making student deletions remove all their marks in the repository.</td>
   </tr>
 </table>
+
+# Evaluation
+- I could've implemented a way to store students, courses and modules in a database. This would've made the application persistent and as a result, could've saved the user a lot of time and would prevent them from having to constantly input data. Furthermore, I could've then expanded upon this to allow for user accounts to be created.
+
+- I could've created a "person" superclass and implementated a tutors class. This would've allowed the user to see which classes are being taught by who, and could've then be used to implement other statistics (average grade per module taught, etc) to allow the user to make decisions regarding how well a tutor is doing.
+
+- I learnt from Project A and implemented a menuing system. However, due to time constraints, I had to rewrite it to simplify it from my initial objectives. As a result, features such as allowing the user to go back or forward was not implemented, and going home was also not implemented. Taking more time on this would've saved the user a lot of time if implemented and could've simplified the flow of the program significantly.
+
+- I liked the implementation of my actions system for OptionMenus, however, I feel like they could've been expanded. There could've been a subclass that launched a menu and added it to a menus stack (would've been great for the creation interfaces as I could've added ways for the user to go back before creating an object). This would've allowed the user to return despite any mistakes they made, and would've made the program far less frustrating and easier to use.
+
+- Colour! In the previous project, I added in colours to mark out errors, how well songs are performing and for other messages. I could've implemented similar here so the app wasn't as bland and the user could've differentiated messages without having to read them. This would've then allowed the user to be less distracted and would've allowed me to put their focus whenever an issue rose up. 
