@@ -72,7 +72,7 @@ In Java, two main types of polymorphism is supported:
 - Compile-Time Polymorphism: in this form of polymorphism, the programmer implements multiple methods within the same class that uses the same names, but may use a different set of parameters called “method overloading.”  
 - Run-Time Polymorphism: in this form of polymorphism, a class can override a method of its superclass, enabling the programmer to customise or even replace the behaviour of a method. This is known as “method overriding.”
 
-In the real world, there may be a superclass called “animal.” There may be then subclasses called “cat” and “dog”, and they may have different versions of a method called “MakeSound.” In the real world, cats don’t typically bark and dogs don’t typically meow. So, this system ensures that methods in subclasses are called. As a result, code is flexible and extensible because new object types can be implemented without significant code changes. Existing code can also interact uniformly with all subclasses.
+In the real world, there may be a superclass called “animal.” There may be then subclasses called “cat” and “dog”, and they may have different versions of a method called “MakeSound.” In the real world, cats don’t typically bark and dogs don’t typically meow. So, this system ensures that methods in subclasses are called with different behaviours. As a result, code is flexible and extensible because new object types can be implemented without significant code changes. Existing code can also interact uniformly with all subclasses.
 
 ---
 
