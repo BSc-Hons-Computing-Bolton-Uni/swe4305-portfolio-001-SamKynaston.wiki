@@ -30,15 +30,11 @@ basic principles of object-oriented program programming & design **(LO1)**
 
 * [Logbook](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook)
 
-  * [Task One](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-one)
-  * [Task Two](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-two)
-  * [Task Three](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-three)
-  * [Task Four](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-four)
-  * [Task Five](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-five)
-  * [Task Six](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-six)
-  * [Task Seven](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-seven)
-  * [Task Eight](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-eight)
-  * [Task Nine](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#task-nine)
+  * [Week One](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#week-one-input--output)
+  * [Week Two](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#week-two-iteration--selection)
+  * [Week Three](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#week-three-classes-and-objects)
+  * [Week Four](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#week-four-data-structures-and-collections)
+  * [Week Five](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Logbook#week-five-consolidation)
 
 * [Project A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/wiki/Project-A)
 
