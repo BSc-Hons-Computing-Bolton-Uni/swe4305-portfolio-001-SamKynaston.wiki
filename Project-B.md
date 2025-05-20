@@ -338,8 +338,8 @@ This is a console-based application that should allow the user to:
 
 <h3>Course.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(1).png" width="40%"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(2).png" width="40%"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(1).png"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(2).png"/>
 </p>
 
 <h3>CourseSelection.Java</h3>
@@ -354,35 +354,35 @@ This is a console-based application that should allow the user to:
 
 <h3>Input.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Input.Java%20(1).png" width="50%"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Input.Java%20(2).png" width="50%"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Input.Java%20(1).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Input.Java%20(2).png" />
 </p>
 
 <h3>Main.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Main.Java%20(1).png" width="50%"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Main.Java%20(2).png" width="50%"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Main.Java%20(1).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Main.Java%20(2).png" />
 </p>
 
 <h3>MainMenu.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(1).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(2).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(3).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(4).png" width="400"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(1).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(2).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(3).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/MainMenu.Java%20(4).png" />
 </p>
 
 <h3>Mark.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Mark.Java%20(1).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Mark.Java%20(2).png" width="400"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Mark.Java%20(1).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Mark.Java%20(2).png" />
 </p>
 
 <h3>Module.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(1).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(2).png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(3).png" width="400"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(1).png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(2).png"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Module.Java%20(3).png" />
 </p>
 
 <h3>ModuleSelection.Java</h3>
@@ -417,10 +417,10 @@ This is a console-based application that should allow the user to:
 
 # Unit Testing
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/1.png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/2.png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/3.png" width="400"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/4.png" width="400"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/1.png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/2.png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/3.png" />
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Testing/4.png" />
 </p>
 
 ## Results
