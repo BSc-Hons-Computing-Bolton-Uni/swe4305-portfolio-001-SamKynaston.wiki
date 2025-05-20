@@ -338,8 +338,8 @@ This is a console-based application that should allow the user to:
 
 <h3>Course.Java</h3>
 <p>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(1).png" width="50%"/>
-  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(2).png" width="50%"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(1).png" width="40%"/>
+  <img src="https://raw.githubusercontent.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-SamKynaston/main/Projects/ProjectB/Screenshots/Code/Course.Java%20(2).png" width="40%"/>
 </p>
 
 <h3>CourseSelection.Java</h3>
